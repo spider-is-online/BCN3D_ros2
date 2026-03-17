@@ -1,0 +1,1276 @@
+[0.000000] (-) TimerEvent: {}
+[0.002304] (moveo_moveit) JobQueued: {'identifier': 'moveo_moveit', 'dependencies': OrderedDict()}
+[0.002512] (moveo_urdf) JobQueued: {'identifier': 'moveo_urdf', 'dependencies': OrderedDict()}
+[0.002612] (moveo_moveit_config) JobQueued: {'identifier': 'moveo_moveit_config', 'dependencies': OrderedDict([('moveo_urdf', '/home/ros2/moveo_ros2_ws/install/moveo_urdf')])}
+[0.002694] (moveo_urdf) JobStarted: {'identifier': 'moveo_urdf'}
+[0.033917] (moveo_moveit) JobStarted: {'identifier': 'moveo_moveit'}
+[0.064759] (moveo_urdf) JobProgress: {'identifier': 'moveo_urdf', 'progress': 'cmake'}
+[0.066068] (moveo_urdf) JobProgress: {'identifier': 'moveo_urdf', 'progress': 'build'}
+[0.068555] (moveo_urdf) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/moveo_ros2_ws/build/moveo_urdf', '--', '-j4', '-l4'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_urdf', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_urdf'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[0.086858] (moveo_moveit) JobProgress: {'identifier': 'moveo_moveit', 'progress': 'cmake'}
+[0.090766] (moveo_moveit) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit', '-DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[0.101155] (-) TimerEvent: {}
+[0.175196] (moveo_moveit) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.201337] (-) TimerEvent: {}
+[0.202147] (moveo_urdf) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.301524] (-) TimerEvent: {}
+[0.402362] (-) TimerEvent: {}
+[0.503148] (-) TimerEvent: {}
+[0.603999] (-) TimerEvent: {}
+[0.705189] (-) TimerEvent: {}
+[0.806044] (-) TimerEvent: {}
+[0.906960] (-) TimerEvent: {}
+[0.911355] (moveo_moveit) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.007142] (-) TimerEvent: {}
+[1.100997] (moveo_urdf) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.107351] (-) TimerEvent: {}
+[1.114070] (moveo_urdf) StdoutLine: {'line': b'-- Generating done\n'}
+[1.124243] (moveo_urdf) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/moveo_ros2_ws/build/moveo_urdf\n'}
+[1.207621] (-) TimerEvent: {}
+[1.258021] (moveo_urdf) CommandEnded: {'returncode': 0}
+[1.261865] (moveo_urdf) JobProgress: {'identifier': 'moveo_urdf', 'progress': 'install'}
+[1.307723] (-) TimerEvent: {}
+[1.315034] (moveo_urdf) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/moveo_ros2_ws/build/moveo_urdf'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_urdf', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_urdf'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[1.357777] (moveo_urdf) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.358887] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/config\n'}
+[1.359945] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/config/joint_names_move_urdf.yaml\n'}
+[1.360885] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/launch\n'}
+[1.361804] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/launch/display.launch.py\n'}
+[1.362460] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/launch/gazebo_old.launch.py\n'}
+[1.363115] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/launch/gazebo.launch.py\n'}
+[1.364173] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/launch/gazebo_sdf.launch.py\n'}
+[1.364884] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes\n'}
+[1.365511] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear.STL\n'}
+[1.366381] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol.STL\n'}
+[1.368696] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo_col.STL\n'}
+[1.369632] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear_col.STL\n'}
+[1.370480] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo.STL\n'}
+[1.372615] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_1.STL\n'}
+[1.407913] (-) TimerEvent: {}
+[1.418704] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_3.STL\n'}
+[1.431673] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_5.STL\n'}
+[1.453811] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol_col.STL\n'}
+[1.454854] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol.STL\n'}
+[1.455852] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo.STL\n'}
+[1.457395] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_4.STL\n'}
+[1.500288] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_1_col.STL\n'}
+[1.508119] (-) TimerEvent: {}
+[1.513042] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo_col.STL\n'}
+[1.514139] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/base_link_col.STL\n'}
+[1.515750] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_2.STL\n'}
+[1.517665] (moveo_moveit) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.561275] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_5_col.STL\n'}
+[1.566898] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/base_link.STL\n'}
+[1.608350] (-) TimerEvent: {}
+[1.627945] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_4_col.STL\n'}
+[1.634479] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_3_col.STL\n'}
+[1.638697] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Link_2_col.STL\n'}
+[1.646631] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol_col.STL\n'}
+[1.647780] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear.STL\n'}
+[1.650157] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear_col.STL\n'}
+[1.651182] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/rviz\n'}
+[1.652140] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/rviz/moveo_urdf.rviz\n'}
+[1.653247] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/urdf\n'}
+[1.654016] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_og.urdf\n'}
+[1.654911] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_new.urdf\n'}
+[1.655742] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf.urdf\n'}
+[1.659771] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/ament_index/resource_index/package_run_dependencies/moveo_urdf\n'}
+[1.660799] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/ament_index/resource_index/parent_prefix_path/moveo_urdf\n'}
+[1.661875] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.sh\n'}
+[1.662521] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.dsv\n'}
+[1.663328] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/environment/path.sh\n'}
+[1.664359] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/environment/path.dsv\n'}
+[1.665372] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/local_setup.bash\n'}
+[1.666223] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/local_setup.sh\n'}
+[1.667206] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/local_setup.zsh\n'}
+[1.668193] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/local_setup.dsv\n'}
+[1.669184] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.dsv\n'}
+[1.670146] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/ament_index/resource_index/packages/moveo_urdf\n'}
+[1.671460] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig.cmake\n'}
+[1.672464] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig-version.cmake\n'}
+[1.673391] (moveo_urdf) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.xml\n'}
+[1.681474] (moveo_urdf) CommandEnded: {'returncode': 0}
+[1.712382] (-) TimerEvent: {}
+[1.770432] (moveo_urdf) JobEnded: {'identifier': 'moveo_urdf', 'rc': 0}
+[1.776171] (moveo_moveit_config) JobStarted: {'identifier': 'moveo_moveit_config'}
+[1.812659] (-) TimerEvent: {}
+[1.829038] (moveo_moveit_config) JobProgress: {'identifier': 'moveo_moveit_config', 'progress': 'cmake'}
+[1.835056] (moveo_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit_config', '-DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit_config'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[1.863663] (moveo_moveit) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.912871] (-) TimerEvent: {}
+[1.916955] (moveo_moveit) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.994544] (moveo_moveit) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.013097] (-) TimerEvent: {}
+[2.104280] (moveo_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.113289] (-) TimerEvent: {}
+[2.207055] (moveo_moveit_config) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.213495] (-) TimerEvent: {}
+[2.251843] (moveo_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.313723] (-) TimerEvent: {}
+[2.414673] (-) TimerEvent: {}
+[2.515706] (-) TimerEvent: {}
+[2.538026] (moveo_moveit) StdoutLine: {'line': b'-- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)\n'}
+[2.539527] (moveo_moveit_config) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.595910] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.615911] (-) TimerEvent: {}
+[2.716917] (-) TimerEvent: {}
+[2.818037] (-) TimerEvent: {}
+[2.919153] (-) TimerEvent: {}
+[3.020248] (-) TimerEvent: {}
+[3.078583] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.120470] (-) TimerEvent: {}
+[3.121463] (moveo_moveit_config) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.122669] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.125153] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.140734] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.220747] (-) TimerEvent: {}
+[3.321880] (-) TimerEvent: {}
+[3.422951] (-) TimerEvent: {}
+[3.524071] (-) TimerEvent: {}
+[3.620970] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.624258] (-) TimerEvent: {}
+[3.669103] (moveo_moveit_config) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.670886] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.673639] (moveo_moveit_config) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.701334] (moveo_moveit_config) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.724506] (-) TimerEvent: {}
+[3.742654] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread \n'}
+[3.824713] (-) TimerEvent: {}
+[3.925642] (-) TimerEvent: {}
+[4.026549] (-) TimerEvent: {}
+[4.127662] (-) TimerEvent: {}
+[4.228505] (-) TimerEvent: {}
+[4.329523] (-) TimerEvent: {}
+[4.430479] (-) TimerEvent: {}
+[4.531712] (-) TimerEvent: {}
+[4.632742] (-) TimerEvent: {}
+[4.659472] (moveo_moveit_config) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[4.732980] (-) TimerEvent: {}
+[4.834014] (-) TimerEvent: {}
+[4.935029] (-) TimerEvent: {}
+[5.015783] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[5.035295] (-) TimerEvent: {}
+[5.136681] (-) TimerEvent: {}
+[5.238214] (-) TimerEvent: {}
+[5.339380] (-) TimerEvent: {}
+[5.440510] (-) TimerEvent: {}
+[5.462097] (moveo_moveit) StdoutLine: {'line': b'-- Found parameter_traits: 0.6.0 (/opt/ros/humble/share/parameter_traits/cmake)\n'}
+[5.540795] (-) TimerEvent: {}
+[5.642115] (-) TimerEvent: {}
+[5.743403] (-) TimerEvent: {}
+[5.844688] (-) TimerEvent: {}
+[5.945860] (-) TimerEvent: {}
+[5.961037] (moveo_moveit) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[5.997141] (moveo_moveit) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[6.008005] (moveo_moveit_config) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.022463] (moveo_moveit_config) StdoutLine: {'line': b'-- Generating done\n'}
+[6.031766] (moveo_moveit_config) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/moveo_ros2_ws/build/moveo_moveit_config\n'}
+[6.046033] (-) TimerEvent: {}
+[6.050211] (moveo_moveit_config) CommandEnded: {'returncode': 0}
+[6.053347] (moveo_moveit_config) JobProgress: {'identifier': 'moveo_moveit_config', 'progress': 'build'}
+[6.054786] (moveo_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config', '--', '-j4', '-l4'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[6.146296] (-) TimerEvent: {}
+[6.247347] (-) TimerEvent: {}
+[6.305619] (moveo_moveit_config) CommandEnded: {'returncode': 0}
+[6.309548] (moveo_moveit_config) JobProgress: {'identifier': 'moveo_moveit_config', 'progress': 'install'}
+[6.310624] (moveo_moveit_config) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[6.347655] (-) TimerEvent: {}
+[6.363865] (moveo_moveit_config) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.365049] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config\n'}
+[6.366093] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/kinematics.yaml\n'}
+[6.367041] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/moveit_controllers.yaml\n'}
+[6.367980] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/moveo_urdf.srdf\n'}
+[6.368855] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/ompl_planning.yaml\n'}
+[6.369761] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/fake_controllers.yaml\n'}
+[6.370687] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/config/joint_limits.yaml\n'}
+[6.371694] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch\n'}
+[6.372887] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/moveit_rviz.launch.py\n'}
+[6.373752] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/move_group.launch.py\n'}
+[6.374388] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/ompl_planning_pipeline.launch.py\n'}
+[6.375259] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/moveit_config.py\n'}
+[6.375983] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/warehouse.launch.py\n'}
+[6.376698] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/planning_pipeline.launch.py\n'}
+[6.377740] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/moveo_urdf_moveit_sensor_manager.launch.py\n'}
+[6.378317] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/sensor_manager.launch.py\n'}
+[6.379127] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/moveit.rviz\n'}
+[6.379909] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/setup_assistant.launch.py\n'}
+[6.380640] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/fake_moveit_controller_manager.launch.py\n'}
+[6.381877] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/demo.launch.py\n'}
+[6.382835] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/default_warehouse_db.launch.py\n'}
+[6.383879] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/trajectory_execution.launch.py\n'}
+[6.384713] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/moveo_urdf_moveit_controller_manager.launch.py\n'}
+[6.385551] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/warehouse_settings.launch.py\n'}
+[6.389214] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/joystick_control.launch.py\n'}
+[6.389983] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/run_benchmark_ompl.launch.py\n'}
+[6.390635] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/launch/planning_context.launch.py\n'}
+[6.391180] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/.setup_assistant\n'}
+[6.391745] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/ament_index/resource_index/package_run_dependencies/moveo_moveit_config\n'}
+[6.392880] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/ament_index/resource_index/parent_prefix_path/moveo_moveit_config\n'}
+[6.393910] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/environment/ament_prefix_path.sh\n'}
+[6.394811] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/environment/ament_prefix_path.dsv\n'}
+[6.395610] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/environment/path.sh\n'}
+[6.396324] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/environment/path.dsv\n'}
+[6.397270] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/local_setup.bash\n'}
+[6.398180] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/local_setup.sh\n'}
+[6.399115] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/local_setup.zsh\n'}
+[6.400046] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/local_setup.dsv\n'}
+[6.401085] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.dsv\n'}
+[6.401979] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/ament_index/resource_index/packages/moveo_moveit_config\n'}
+[6.402864] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/cmake/moveo_moveit_configConfig.cmake\n'}
+[6.403730] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/cmake/moveo_moveit_configConfig-version.cmake\n'}
+[6.404748] (moveo_moveit_config) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.xml\n'}
+[6.412887] (moveo_moveit_config) CommandEnded: {'returncode': 0}
+[6.447884] (-) TimerEvent: {}
+[6.485196] (moveo_moveit_config) JobEnded: {'identifier': 'moveo_moveit_config', 'rc': 0}
+[6.548095] (-) TimerEvent: {}
+[6.648761] (-) TimerEvent: {}
+[6.665212] (moveo_moveit) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[6.748933] (-) TimerEvent: {}
+[6.792982] (moveo_moveit) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[6.849149] (-) TimerEvent: {}
+[6.949743] (-) TimerEvent: {}
+[7.009829] (moveo_moveit) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.049903] (-) TimerEvent: {}
+[7.081817] (moveo_moveit) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[7.150104] (-) TimerEvent: {}
+[7.250746] (-) TimerEvent: {}
+[7.351405] (-) TimerEvent: {}
+[7.386294] (moveo_moveit) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.18 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)\n'}
+[7.451644] (-) TimerEvent: {}
+[7.539400] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[7.551822] (-) TimerEvent: {}
+[7.652599] (-) TimerEvent: {}
+[7.753345] (-) TimerEvent: {}
+[7.854153] (-) TimerEvent: {}
+[7.955001] (-) TimerEvent: {}
+[8.056124] (-) TimerEvent: {}
+[8.157218] (-) TimerEvent: {}
+[8.257689] (moveo_moveit) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[8.258401] (-) TimerEvent: {}
+[8.359232] (-) TimerEvent: {}
+[8.460103] (-) TimerEvent: {}
+[8.519817] (moveo_moveit) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[8.520994] (moveo_moveit) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[8.560336] (-) TimerEvent: {}
+[8.661218] (-) TimerEvent: {}
+[8.762101] (-) TimerEvent: {}
+[8.863178] (-) TimerEvent: {}
+[8.964059] (-) TimerEvent: {}
+[9.064977] (-) TimerEvent: {}
+[9.165937] (-) TimerEvent: {}
+[9.266898] (-) TimerEvent: {}
+[9.367736] (-) TimerEvent: {}
+[9.468539] (-) TimerEvent: {}
+[9.569462] (-) TimerEvent: {}
+[9.670477] (-) TimerEvent: {}
+[9.758063] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono \n'}
+[9.770736] (-) TimerEvent: {}
+[9.871686] (-) TimerEvent: {}
+[9.972687] (-) TimerEvent: {}
+[10.019898] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options \n'}
+[10.072954] (-) TimerEvent: {}
+[10.173938] (-) TimerEvent: {}
+[10.220858] (moveo_moveit) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread \n'}
+[10.274224] (-) TimerEvent: {}
+[10.375431] (-) TimerEvent: {}
+[10.476497] (-) TimerEvent: {}
+[10.495058] (moveo_moveit) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[10.576774] (-) TimerEvent: {}
+[10.677753] (-) TimerEvent: {}
+[10.778867] (-) TimerEvent: {}
+[10.879990] (-) TimerEvent: {}
+[10.981186] (-) TimerEvent: {}
+[11.082332] (-) TimerEvent: {}
+[11.183448] (-) TimerEvent: {}
+[11.284664] (-) TimerEvent: {}
+[11.385786] (-) TimerEvent: {}
+[11.486993] (-) TimerEvent: {}
+[11.588014] (-) TimerEvent: {}
+[11.689031] (-) TimerEvent: {}
+[11.790194] (-) TimerEvent: {}
+[11.891286] (-) TimerEvent: {}
+[11.992413] (-) TimerEvent: {}
+[12.093610] (-) TimerEvent: {}
+[12.194526] (-) TimerEvent: {}
+[12.295665] (-) TimerEvent: {}
+[12.396743] (-) TimerEvent: {}
+[12.497726] (-) TimerEvent: {}
+[12.570128] (moveo_moveit) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[12.597971] (-) TimerEvent: {}
+[12.698932] (-) TimerEvent: {}
+[12.799853] (-) TimerEvent: {}
+[12.901002] (-) TimerEvent: {}
+[13.002176] (-) TimerEvent: {}
+[13.103340] (-) TimerEvent: {}
+[13.204347] (-) TimerEvent: {}
+[13.305657] (-) TimerEvent: {}
+[13.406778] (-) TimerEvent: {}
+[13.507681] (-) TimerEvent: {}
+[13.608325] (-) TimerEvent: {}
+[13.709146] (-) TimerEvent: {}
+[13.809986] (-) TimerEvent: {}
+[13.910852] (-) TimerEvent: {}
+[14.011474] (-) TimerEvent: {}
+[14.112179] (-) TimerEvent: {}
+[14.212880] (-) TimerEvent: {}
+[14.313612] (-) TimerEvent: {}
+[14.410193] (moveo_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[14.413782] (-) TimerEvent: {}
+[14.514654] (-) TimerEvent: {}
+[14.615334] (-) TimerEvent: {}
+[14.716257] (-) TimerEvent: {}
+[14.817014] (-) TimerEvent: {}
+[14.917724] (-) TimerEvent: {}
+[15.018440] (-) TimerEvent: {}
+[15.090203] (moveo_moveit) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.118719] (-) TimerEvent: {}
+[15.219485] (-) TimerEvent: {}
+[15.243022] (moveo_moveit) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[15.267807] (moveo_moveit) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[15.319749] (-) TimerEvent: {}
+[15.420550] (-) TimerEvent: {}
+[15.440912] (moveo_moveit) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[15.442160] (moveo_moveit) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[15.443051] (moveo_moveit) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[15.443923] (moveo_moveit) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[15.520779] (-) TimerEvent: {}
+[15.586813] (moveo_moveit) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[15.621083] (-) TimerEvent: {}
+[15.722027] (-) TimerEvent: {}
+[15.822956] (-) TimerEvent: {}
+[15.924030] (-) TimerEvent: {}
+[15.940669] (moveo_moveit) StdoutLine: {'line': b'-- Configuring done\n'}
+[16.024311] (-) TimerEvent: {}
+[16.125475] (-) TimerEvent: {}
+[16.226610] (-) TimerEvent: {}
+[16.327986] (-) TimerEvent: {}
+[16.428966] (-) TimerEvent: {}
+[16.487008] (moveo_moveit) StdoutLine: {'line': b'-- Generating done\n'}
+[16.529259] (-) TimerEvent: {}
+[16.614270] (moveo_moveit) StdoutLine: {'line': b'-- Build files have been written to: /home/ros2/moveo_ros2_ws/build/moveo_moveit\n'}
+[16.629544] (-) TimerEvent: {}
+[16.687136] (moveo_moveit) CommandEnded: {'returncode': 0}
+[16.691668] (moveo_moveit) JobProgress: {'identifier': 'moveo_moveit', 'progress': 'build'}
+[16.694080] (moveo_moveit) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/moveo_ros2_ws/build/moveo_moveit', '--', '-j4', '-l4'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[16.729859] (-) TimerEvent: {}
+[16.831197] (-) TimerEvent: {}
+[16.932380] (-) TimerEvent: {}
+[17.034793] (-) TimerEvent: {}
+[17.135320] (moveo_moveit) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[17.141141] (-) TimerEvent: {}
+[17.253784] (-) TimerEvent: {}
+[17.291004] (moveo_moveit) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[17.354049] (-) TimerEvent: {}
+[17.358279] (moveo_moveit) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/move_group_1.dir/src/move_group_interface_coor_1.cpp.o\x1b[0m\n'}
+[17.417634] (moveo_moveit) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_copy_moveo_moveit\n'}
+[17.455767] (-) TimerEvent: {}
+[17.565798] (-) TimerEvent: {}
+[17.675139] (-) TimerEvent: {}
+[17.777777] (-) TimerEvent: {}
+[17.878945] (-) TimerEvent: {}
+[17.983488] (-) TimerEvent: {}
+[18.084682] (-) TimerEvent: {}
+[18.187717] (-) TimerEvent: {}
+[18.288552] (-) TimerEvent: {}
+[18.391701] (-) TimerEvent: {}
+[18.492453] (-) TimerEvent: {}
+[18.593296] (-) TimerEvent: {}
+[18.696713] (-) TimerEvent: {}
+[18.797546] (-) TimerEvent: {}
+[18.898379] (-) TimerEvent: {}
+[18.999206] (-) TimerEvent: {}
+[19.102927] (-) TimerEvent: {}
+[19.203913] (-) TimerEvent: {}
+[19.304871] (-) TimerEvent: {}
+[19.406732] (-) TimerEvent: {}
+[19.509777] (-) TimerEvent: {}
+[19.610931] (-) TimerEvent: {}
+[19.713748] (-) TimerEvent: {}
+[19.814770] (-) TimerEvent: {}
+[19.917763] (-) TimerEvent: {}
+[20.021773] (-) TimerEvent: {}
+[20.122981] (-) TimerEvent: {}
+[20.191465] (moveo_moveit) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_generator_c.dir/rosidl_generator_c/moveo_moveit/msg/detail/arm_joint_state__functions.c.o\x1b[0m\n'}
+[20.223228] (-) TimerEvent: {}
+[20.324512] (-) TimerEvent: {}
+[20.427155] (-) TimerEvent: {}
+[20.434837] (moveo_moveit) StdoutLine: {'line': b'[ 11%] Built target moveo_moveit__cpp\n'}
+[20.527842] (-) TimerEvent: {}
+[20.560864] (moveo_moveit) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[20.628081] (-) TimerEvent: {}
+[20.732216] (-) TimerEvent: {}
+[20.769618] (moveo_moveit) StdoutLine: {'line': b'[ 17%] \x1b[32m\x1b[1mLinking C shared library libmoveo_moveit__rosidl_generator_c.so\x1b[0m\n'}
+[20.834765] (-) TimerEvent: {}
+[20.940787] (-) TimerEvent: {}
+[21.056147] (-) TimerEvent: {}
+[21.155942] (moveo_moveit) StdoutLine: {'line': b'[ 17%] Built target moveo_moveit__rosidl_generator_c\n'}
+[21.156763] (-) TimerEvent: {}
+[21.250898] (moveo_moveit) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[21.259710] (-) TimerEvent: {}
+[21.356398] (moveo_moveit) StdoutLine: {'line': b'running egg_info\n'}
+[21.359894] (-) TimerEvent: {}
+[21.362827] (moveo_moveit) StdoutLine: {'line': b'creating moveo_moveit.egg-info\n'}
+[21.363855] (moveo_moveit) StdoutLine: {'line': b'writing moveo_moveit.egg-info/PKG-INFO\n'}
+[21.364714] (moveo_moveit) StdoutLine: {'line': b'writing dependency_links to moveo_moveit.egg-info/dependency_links.txt\n'}
+[21.367671] (moveo_moveit) StdoutLine: {'line': b'writing top-level names to moveo_moveit.egg-info/top_level.txt\n'}
+[21.368663] (moveo_moveit) StdoutLine: {'line': b"writing manifest file 'moveo_moveit.egg-info/SOURCES.txt'\n"}
+[21.403716] (moveo_moveit) StdoutLine: {'line': b"reading manifest file 'moveo_moveit.egg-info/SOURCES.txt'\n"}
+[21.409706] (moveo_moveit) StdoutLine: {'line': b"writing manifest file 'moveo_moveit.egg-info/SOURCES.txt'\n"}
+[21.461733] (-) TimerEvent: {}
+[21.562750] (-) TimerEvent: {}
+[21.666155] (-) TimerEvent: {}
+[21.667626] (moveo_moveit) StdoutLine: {'line': b'[ 20%] Built target ament_cmake_python_build_moveo_moveit_egg\n'}
+[21.767734] (-) TimerEvent: {}
+[21.784766] (moveo_moveit) StdoutLine: {'line': b'[ 22%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[21.870714] (-) TimerEvent: {}
+[21.971590] (-) TimerEvent: {}
+[22.072534] (-) TimerEvent: {}
+[22.175055] (-) TimerEvent: {}
+[22.276097] (-) TimerEvent: {}
+[22.380743] (-) TimerEvent: {}
+[22.481831] (-) TimerEvent: {}
+[22.582756] (-) TimerEvent: {}
+[22.685053] (-) TimerEvent: {}
+[22.788739] (-) TimerEvent: {}
+[22.890190] (-) TimerEvent: {}
+[22.939792] (moveo_moveit) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/moveo_moveit/msg/arm_joint_state__type_support.cpp.o\x1b[0m\n'}
+[22.991741] (-) TimerEvent: {}
+[23.095096] (-) TimerEvent: {}
+[23.196325] (-) TimerEvent: {}
+[23.300103] (-) TimerEvent: {}
+[23.401322] (-) TimerEvent: {}
+[23.505024] (-) TimerEvent: {}
+[23.606249] (-) TimerEvent: {}
+[23.707470] (-) TimerEvent: {}
+[23.810175] (-) TimerEvent: {}
+[23.914431] (-) TimerEvent: {}
+[24.015708] (-) TimerEvent: {}
+[24.118037] (-) TimerEvent: {}
+[24.148341] (moveo_moveit) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/moveo_moveit/msg/detail/dds_fastrtps/arm_joint_state__type_support.cpp.o\x1b[0m\n'}
+[24.219752] (-) TimerEvent: {}
+[24.322929] (-) TimerEvent: {}
+[24.423888] (-) TimerEvent: {}
+[24.524990] (-) TimerEvent: {}
+[24.628163] (-) TimerEvent: {}
+[24.730797] (-) TimerEvent: {}
+[24.831889] (-) TimerEvent: {}
+[24.858905] (moveo_moveit) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/moveo_moveit/msg/detail/arm_joint_state__type_support.c.o\x1b[0m\n'}
+[24.934794] (-) TimerEvent: {}
+[25.036651] (-) TimerEvent: {}
+[25.137988] (-) TimerEvent: {}
+[25.242030] (-) TimerEvent: {}
+[25.249089] (moveo_moveit) StdoutLine: {'line': b'[ 34%] \x1b[32m\x1b[1mLinking C shared library libmoveo_moveit__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[25.344762] (-) TimerEvent: {}
+[25.446060] (-) TimerEvent: {}
+[25.550019] (-) TimerEvent: {}
+[25.603166] (moveo_moveit) StdoutLine: {'line': b'[ 34%] Built target moveo_moveit__rosidl_typesupport_introspection_c\n'}
+[25.641736] (moveo_moveit) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[25.650228] (-) TimerEvent: {}
+[25.704220] (moveo_moveit) StdoutLine: {'line': b'[ 40%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[25.750457] (-) TimerEvent: {}
+[25.854082] (-) TimerEvent: {}
+[25.954945] (-) TimerEvent: {}
+[26.030146] (moveo_moveit) StdoutLine: {'line': b'[ 40%] Built target moveo_moveit__rosidl_typesupport_cpp\n'}
+[26.055810] (-) TimerEvent: {}
+[26.132765] (moveo_moveit) StdoutLine: {'line': b'[ 42%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[26.156034] (-) TimerEvent: {}
+[26.259100] (-) TimerEvent: {}
+[26.362743] (-) TimerEvent: {}
+[26.463742] (-) TimerEvent: {}
+[26.568163] (-) TimerEvent: {}
+[26.670079] (-) TimerEvent: {}
+[26.774845] (-) TimerEvent: {}
+[26.885194] (-) TimerEvent: {}
+[26.987067] (-) TimerEvent: {}
+[27.090131] (-) TimerEvent: {}
+[27.191871] (-) TimerEvent: {}
+[27.296192] (-) TimerEvent: {}
+[27.397273] (-) TimerEvent: {}
+[27.500777] (-) TimerEvent: {}
+[27.602052] (-) TimerEvent: {}
+[27.703304] (-) TimerEvent: {}
+[27.807183] (-) TimerEvent: {}
+[27.908387] (-) TimerEvent: {}
+[27.990446] (moveo_moveit) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[28.010769] (-) TimerEvent: {}
+[28.111983] (-) TimerEvent: {}
+[28.215027] (-) TimerEvent: {}
+[28.316878] (-) TimerEvent: {}
+[28.421216] (-) TimerEvent: {}
+[28.522514] (-) TimerEvent: {}
+[28.527073] (moveo_moveit) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_c.dir/rosidl_typesupport_c/moveo_moveit/msg/arm_joint_state__type_support.cpp.o\x1b[0m\n'}
+[28.624826] (-) TimerEvent: {}
+[28.726217] (-) TimerEvent: {}
+[28.830248] (-) TimerEvent: {}
+[28.922686] (moveo_moveit) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_c.so\x1b[0m\n'}
+[28.930516] (-) TimerEvent: {}
+[28.941142] (moveo_moveit) StdoutLine: {'line': b'[ 51%] Built target moveo_moveit__rosidl_typesupport_fastrtps_cpp\n'}
+[29.030815] (-) TimerEvent: {}
+[29.042881] (moveo_moveit) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/moveo_moveit/msg/detail/arm_joint_state__type_support.cpp.o\x1b[0m\n'}
+[29.131069] (-) TimerEvent: {}
+[29.234200] (-) TimerEvent: {}
+[29.244872] (moveo_moveit) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/moveit_convert.dir/src/moveit_convert.cpp.o\x1b[0m\n'}
+[29.334473] (-) TimerEvent: {}
+[29.438235] (-) TimerEvent: {}
+[29.512374] (moveo_moveit) StdoutLine: {'line': b'[ 57%] Built target moveo_moveit__rosidl_typesupport_c\n'}
+[29.539753] (-) TimerEvent: {}
+[29.621281] (moveo_moveit) StdoutLine: {'line': b'[ 60%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[29.639948] (-) TimerEvent: {}
+[29.744070] (-) TimerEvent: {}
+[29.845023] (-) TimerEvent: {}
+[29.946102] (-) TimerEvent: {}
+[30.048097] (-) TimerEvent: {}
+[30.152128] (-) TimerEvent: {}
+[30.253230] (-) TimerEvent: {}
+[30.354363] (-) TimerEvent: {}
+[30.458772] (-) TimerEvent: {}
+[30.559901] (-) TimerEvent: {}
+[30.661073] (-) TimerEvent: {}
+[30.765169] (-) TimerEvent: {}
+[30.866269] (-) TimerEvent: {}
+[30.967400] (-) TimerEvent: {}
+[31.072950] (-) TimerEvent: {}
+[31.174233] (-) TimerEvent: {}
+[31.276801] (-) TimerEvent: {}
+[31.378136] (-) TimerEvent: {}
+[31.481200] (-) TimerEvent: {}
+[31.585152] (-) TimerEvent: {}
+[31.686111] (-) TimerEvent: {}
+[31.786936] (-) TimerEvent: {}
+[31.890727] (-) TimerEvent: {}
+[31.991594] (-) TimerEvent: {}
+[32.092493] (-) TimerEvent: {}
+[32.194756] (-) TimerEvent: {}
+[32.295755] (-) TimerEvent: {}
+[32.398807] (-) TimerEvent: {}
+[32.500003] (-) TimerEvent: {}
+[32.602762] (-) TimerEvent: {}
+[32.706764] (-) TimerEvent: {}
+[32.735110] (moveo_moveit) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/moveo_moveit/msg/detail/arm_joint_state__type_support_c.cpp.o\x1b[0m\n'}
+[32.791946] (moveo_moveit) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[32.809754] (-) TimerEvent: {}
+[32.911310] (-) TimerEvent: {}
+[33.012409] (-) TimerEvent: {}
+[33.115045] (-) TimerEvent: {}
+[33.160902] (moveo_moveit) StdoutLine: {'line': b'[ 65%] Built target moveo_moveit__rosidl_typesupport_introspection_cpp\n'}
+[33.215269] (-) TimerEvent: {}
+[33.316542] (-) TimerEvent: {}
+[33.417399] (-) TimerEvent: {}
+[33.518360] (-) TimerEvent: {}
+[33.619297] (-) TimerEvent: {}
+[33.720236] (-) TimerEvent: {}
+[33.821343] (-) TimerEvent: {}
+[33.922369] (-) TimerEvent: {}
+[34.023367] (-) TimerEvent: {}
+[34.124407] (-) TimerEvent: {}
+[34.225443] (-) TimerEvent: {}
+[34.326461] (-) TimerEvent: {}
+[34.427491] (-) TimerEvent: {}
+[34.530813] (-) TimerEvent: {}
+[34.636940] (-) TimerEvent: {}
+[34.738176] (-) TimerEvent: {}
+[34.839405] (-) TimerEvent: {}
+[34.940663] (-) TimerEvent: {}
+[35.041818] (-) TimerEvent: {}
+[35.143009] (-) TimerEvent: {}
+[35.244221] (-) TimerEvent: {}
+[35.345429] (-) TimerEvent: {}
+[35.446689] (-) TimerEvent: {}
+[35.547952] (-) TimerEvent: {}
+[35.649198] (-) TimerEvent: {}
+[35.750412] (-) TimerEvent: {}
+[35.851675] (-) TimerEvent: {}
+[35.949804] (moveo_moveit) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[35.951876] (-) TimerEvent: {}
+[36.053634] (-) TimerEvent: {}
+[36.154907] (-) TimerEvent: {}
+[36.256151] (-) TimerEvent: {}
+[36.357616] (-) TimerEvent: {}
+[36.459531] (-) TimerEvent: {}
+[36.560791] (-) TimerEvent: {}
+[36.638636] (moveo_moveit) StdoutLine: {'line': b'[ 68%] Built target moveo_moveit__rosidl_typesupport_fastrtps_c\n'}
+[36.663125] (-) TimerEvent: {}
+[36.764996] (-) TimerEvent: {}
+[36.866229] (-) TimerEvent: {}
+[36.893043] (moveo_moveit) StdoutLine: {'line': b'[ 68%] Built target moveo_moveit\n'}
+[36.966896] (-) TimerEvent: {}
+[37.068693] (-) TimerEvent: {}
+[37.150440] (moveo_moveit) StdoutLine: {'line': b'[ 71%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[37.169039] (-) TimerEvent: {}
+[37.270903] (-) TimerEvent: {}
+[37.372144] (-) TimerEvent: {}
+[37.473438] (-) TimerEvent: {}
+[37.574722] (-) TimerEvent: {}
+[37.675899] (-) TimerEvent: {}
+[37.778793] (-) TimerEvent: {}
+[37.880616] (-) TimerEvent: {}
+[37.984785] (-) TimerEvent: {}
+[38.086532] (-) TimerEvent: {}
+[38.191159] (-) TimerEvent: {}
+[38.292381] (-) TimerEvent: {}
+[38.396064] (-) TimerEvent: {}
+[38.497297] (-) TimerEvent: {}
+[38.599919] (-) TimerEvent: {}
+[38.702782] (-) TimerEvent: {}
+[38.804049] (-) TimerEvent: {}
+[38.906790] (-) TimerEvent: {}
+[39.010791] (-) TimerEvent: {}
+[39.112134] (-) TimerEvent: {}
+[39.213307] (-) TimerEvent: {}
+[39.315760] (-) TimerEvent: {}
+[39.417725] (-) TimerEvent: {}
+[39.522287] (-) TimerEvent: {}
+[39.623305] (-) TimerEvent: {}
+[39.724867] (-) TimerEvent: {}
+[39.825922] (-) TimerEvent: {}
+[39.927391] (-) TimerEvent: {}
+[40.028476] (-) TimerEvent: {}
+[40.129722] (-) TimerEvent: {}
+[40.232872] (-) TimerEvent: {}
+[40.334552] (-) TimerEvent: {}
+[40.436237] (-) TimerEvent: {}
+[40.537431] (-) TimerEvent: {}
+[40.638685] (-) TimerEvent: {}
+[40.739825] (-) TimerEvent: {}
+[40.843808] (-) TimerEvent: {}
+[40.945089] (-) TimerEvent: {}
+[41.048390] (-) TimerEvent: {}
+[41.149700] (-) TimerEvent: {}
+[41.184604] (moveo_moveit) StdoutLine: {'line': b'[ 71%] Built target moveo_moveit__py\n'}
+[41.249969] (-) TimerEvent: {}
+[41.351765] (-) TimerEvent: {}
+[41.437293] (moveo_moveit) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_generator_py.dir/rosidl_generator_py/moveo_moveit/msg/_arm_joint_state_s.c.o\x1b[0m\n'}
+[41.452052] (-) TimerEvent: {}
+[41.554056] (-) TimerEvent: {}
+[41.655284] (-) TimerEvent: {}
+[41.756423] (-) TimerEvent: {}
+[41.862810] (-) TimerEvent: {}
+[41.964306] (-) TimerEvent: {}
+[42.065746] (-) TimerEvent: {}
+[42.167237] (-) TimerEvent: {}
+[42.268316] (-) TimerEvent: {}
+[42.346693] (moveo_moveit) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/moveo_moveit/libmoveo_moveit__rosidl_generator_py.so\x1b[0m\n'}
+[42.368613] (-) TimerEvent: {}
+[42.469777] (-) TimerEvent: {}
+[42.570987] (-) TimerEvent: {}
+[42.672229] (-) TimerEvent: {}
+[42.709213] (moveo_moveit) StdoutLine: {'line': b'[ 77%] Built target moveo_moveit__rosidl_generator_py\n'}
+[42.773923] (-) TimerEvent: {}
+[42.875804] (-) TimerEvent: {}
+[42.975028] (moveo_moveit) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[42.976225] (-) TimerEvent: {}
+[43.045913] (moveo_moveit) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[43.077925] (-) TimerEvent: {}
+[43.179264] (-) TimerEvent: {}
+[43.282788] (-) TimerEvent: {}
+[43.384108] (-) TimerEvent: {}
+[43.486799] (-) TimerEvent: {}
+[43.588037] (-) TimerEvent: {}
+[43.690032] (-) TimerEvent: {}
+[43.793092] (-) TimerEvent: {}
+[43.894091] (-) TimerEvent: {}
+[43.996069] (-) TimerEvent: {}
+[44.018283] (moveo_moveit) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[44.020736] (moveo_moveit) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[44.098770] (-) TimerEvent: {}
+[44.199911] (-) TimerEvent: {}
+[44.301509] (-) TimerEvent: {}
+[44.379733] (moveo_moveit) StdoutLine: {'line': b'[ 88%] Built target moveo_moveit__rosidl_typesupport_introspection_c__pyext\n'}
+[44.404763] (moveo_moveit) StdoutLine: {'line': b'[ 88%] Built target moveo_moveit__rosidl_typesupport_fastrtps_c__pyext\n'}
+[44.405923] (-) TimerEvent: {}
+[44.507234] (-) TimerEvent: {}
+[44.608368] (-) TimerEvent: {}
+[44.615859] (moveo_moveit) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[44.708726] (-) TimerEvent: {}
+[44.810533] (-) TimerEvent: {}
+[44.911780] (-) TimerEvent: {}
+[45.012973] (-) TimerEvent: {}
+[45.114029] (-) TimerEvent: {}
+[45.215251] (-) TimerEvent: {}
+[45.316479] (-) TimerEvent: {}
+[45.417731] (-) TimerEvent: {}
+[45.518831] (-) TimerEvent: {}
+[45.620036] (-) TimerEvent: {}
+[45.721512] (moveo_moveit) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[45.722768] (-) TimerEvent: {}
+[45.824394] (-) TimerEvent: {}
+[45.927534] (-) TimerEvent: {}
+[46.028802] (-) TimerEvent: {}
+[46.130012] (-) TimerEvent: {}
+[46.137519] (moveo_moveit) StdoutLine: {'line': b'[ 94%] Built target moveo_moveit__rosidl_typesupport_c__pyext\n'}
+[46.230306] (-) TimerEvent: {}
+[46.331619] (-) TimerEvent: {}
+[46.432838] (-) TimerEvent: {}
+[46.534052] (-) TimerEvent: {}
+[46.635373] (-) TimerEvent: {}
+[46.737154] (-) TimerEvent: {}
+[46.838379] (-) TimerEvent: {}
+[46.939543] (-) TimerEvent: {}
+[47.040731] (-) TimerEvent: {}
+[47.141826] (-) TimerEvent: {}
+[47.243049] (-) TimerEvent: {}
+[47.344283] (-) TimerEvent: {}
+[47.445503] (-) TimerEvent: {}
+[47.546791] (-) TimerEvent: {}
+[47.648055] (-) TimerEvent: {}
+[47.749307] (-) TimerEvent: {}
+[47.850450] (-) TimerEvent: {}
+[47.951558] (-) TimerEvent: {}
+[48.052769] (-) TimerEvent: {}
+[48.153911] (-) TimerEvent: {}
+[48.255074] (-) TimerEvent: {}
+[48.356163] (-) TimerEvent: {}
+[48.457265] (-) TimerEvent: {}
+[48.558417] (-) TimerEvent: {}
+[48.659536] (-) TimerEvent: {}
+[48.760790] (-) TimerEvent: {}
+[48.862017] (-) TimerEvent: {}
+[48.963229] (-) TimerEvent: {}
+[49.064417] (-) TimerEvent: {}
+[49.165654] (-) TimerEvent: {}
+[49.266818] (-) TimerEvent: {}
+[49.368006] (-) TimerEvent: {}
+[49.469215] (-) TimerEvent: {}
+[49.570413] (-) TimerEvent: {}
+[49.671558] (-) TimerEvent: {}
+[49.772689] (-) TimerEvent: {}
+[49.873839] (-) TimerEvent: {}
+[49.975041] (-) TimerEvent: {}
+[50.076179] (-) TimerEvent: {}
+[50.177126] (-) TimerEvent: {}
+[50.278123] (-) TimerEvent: {}
+[50.379075] (-) TimerEvent: {}
+[50.480095] (-) TimerEvent: {}
+[50.581014] (-) TimerEvent: {}
+[50.681817] (-) TimerEvent: {}
+[50.782643] (-) TimerEvent: {}
+[50.883413] (-) TimerEvent: {}
+[50.984218] (-) TimerEvent: {}
+[51.085086] (-) TimerEvent: {}
+[51.185980] (-) TimerEvent: {}
+[51.286767] (-) TimerEvent: {}
+[51.387666] (-) TimerEvent: {}
+[51.488540] (-) TimerEvent: {}
+[51.589425] (-) TimerEvent: {}
+[51.690254] (-) TimerEvent: {}
+[51.791172] (-) TimerEvent: {}
+[51.892066] (-) TimerEvent: {}
+[51.992964] (-) TimerEvent: {}
+[52.093877] (-) TimerEvent: {}
+[52.194776] (-) TimerEvent: {}
+[52.295708] (-) TimerEvent: {}
+[52.396689] (-) TimerEvent: {}
+[52.497766] (-) TimerEvent: {}
+[52.599012] (-) TimerEvent: {}
+[52.700315] (-) TimerEvent: {}
+[52.801672] (-) TimerEvent: {}
+[52.902853] (-) TimerEvent: {}
+[53.004073] (-) TimerEvent: {}
+[53.105085] (-) TimerEvent: {}
+[53.206037] (-) TimerEvent: {}
+[53.306966] (-) TimerEvent: {}
+[53.407895] (-) TimerEvent: {}
+[53.508738] (-) TimerEvent: {}
+[53.609643] (-) TimerEvent: {}
+[53.710704] (-) TimerEvent: {}
+[53.811730] (-) TimerEvent: {}
+[53.912642] (-) TimerEvent: {}
+[54.013680] (-) TimerEvent: {}
+[54.114705] (-) TimerEvent: {}
+[54.215790] (-) TimerEvent: {}
+[54.316923] (-) TimerEvent: {}
+[54.417947] (-) TimerEvent: {}
+[54.518991] (-) TimerEvent: {}
+[54.620133] (-) TimerEvent: {}
+[54.721358] (-) TimerEvent: {}
+[54.822636] (-) TimerEvent: {}
+[54.923969] (-) TimerEvent: {}
+[55.025197] (-) TimerEvent: {}
+[55.126362] (-) TimerEvent: {}
+[55.227399] (-) TimerEvent: {}
+[55.328441] (-) TimerEvent: {}
+[55.429449] (-) TimerEvent: {}
+[55.530409] (-) TimerEvent: {}
+[55.631464] (-) TimerEvent: {}
+[55.732524] (-) TimerEvent: {}
+[55.833711] (-) TimerEvent: {}
+[55.934822] (-) TimerEvent: {}
+[56.036032] (-) TimerEvent: {}
+[56.137264] (-) TimerEvent: {}
+[56.238467] (-) TimerEvent: {}
+[56.339712] (-) TimerEvent: {}
+[56.440945] (-) TimerEvent: {}
+[56.542136] (-) TimerEvent: {}
+[56.643334] (-) TimerEvent: {}
+[56.744590] (-) TimerEvent: {}
+[56.845498] (-) TimerEvent: {}
+[56.946558] (-) TimerEvent: {}
+[57.047506] (-) TimerEvent: {}
+[57.148544] (-) TimerEvent: {}
+[57.249637] (-) TimerEvent: {}
+[57.350887] (-) TimerEvent: {}
+[57.452068] (-) TimerEvent: {}
+[57.553103] (-) TimerEvent: {}
+[57.654133] (-) TimerEvent: {}
+[57.755167] (-) TimerEvent: {}
+[57.856278] (-) TimerEvent: {}
+[57.957333] (-) TimerEvent: {}
+[58.058303] (-) TimerEvent: {}
+[58.159203] (-) TimerEvent: {}
+[58.260193] (-) TimerEvent: {}
+[58.361224] (-) TimerEvent: {}
+[58.462373] (-) TimerEvent: {}
+[58.565749] (-) TimerEvent: {}
+[58.666689] (-) TimerEvent: {}
+[58.767619] (-) TimerEvent: {}
+[58.868642] (-) TimerEvent: {}
+[58.969624] (-) TimerEvent: {}
+[59.070691] (-) TimerEvent: {}
+[59.171717] (-) TimerEvent: {}
+[59.272684] (-) TimerEvent: {}
+[59.373645] (-) TimerEvent: {}
+[59.474765] (-) TimerEvent: {}
+[59.575871] (-) TimerEvent: {}
+[59.676994] (-) TimerEvent: {}
+[59.778142] (-) TimerEvent: {}
+[59.879285] (-) TimerEvent: {}
+[59.980490] (-) TimerEvent: {}
+[60.081500] (-) TimerEvent: {}
+[60.182412] (-) TimerEvent: {}
+[60.283357] (-) TimerEvent: {}
+[60.384294] (-) TimerEvent: {}
+[60.486804] (-) TimerEvent: {}
+[60.587720] (-) TimerEvent: {}
+[60.688536] (-) TimerEvent: {}
+[60.789376] (-) TimerEvent: {}
+[60.890223] (-) TimerEvent: {}
+[60.991073] (-) TimerEvent: {}
+[61.091908] (-) TimerEvent: {}
+[61.192750] (-) TimerEvent: {}
+[61.293704] (-) TimerEvent: {}
+[61.394617] (-) TimerEvent: {}
+[61.495519] (-) TimerEvent: {}
+[61.596516] (-) TimerEvent: {}
+[61.697705] (-) TimerEvent: {}
+[61.798513] (-) TimerEvent: {}
+[61.899368] (-) TimerEvent: {}
+[62.000212] (-) TimerEvent: {}
+[62.101071] (-) TimerEvent: {}
+[62.201999] (-) TimerEvent: {}
+[62.302872] (-) TimerEvent: {}
+[62.404075] (-) TimerEvent: {}
+[62.505016] (-) TimerEvent: {}
+[62.605984] (-) TimerEvent: {}
+[62.707034] (-) TimerEvent: {}
+[62.808072] (-) TimerEvent: {}
+[62.909139] (-) TimerEvent: {}
+[63.010182] (-) TimerEvent: {}
+[63.111218] (-) TimerEvent: {}
+[63.212222] (-) TimerEvent: {}
+[63.313388] (-) TimerEvent: {}
+[63.414558] (-) TimerEvent: {}
+[63.515526] (-) TimerEvent: {}
+[63.616423] (-) TimerEvent: {}
+[63.717300] (-) TimerEvent: {}
+[63.818192] (-) TimerEvent: {}
+[63.919081] (-) TimerEvent: {}
+[64.019995] (-) TimerEvent: {}
+[64.121170] (-) TimerEvent: {}
+[64.222351] (-) TimerEvent: {}
+[64.323509] (-) TimerEvent: {}
+[64.424534] (-) TimerEvent: {}
+[64.525466] (-) TimerEvent: {}
+[64.626402] (-) TimerEvent: {}
+[64.727341] (-) TimerEvent: {}
+[64.828356] (-) TimerEvent: {}
+[64.929299] (-) TimerEvent: {}
+[65.030261] (-) TimerEvent: {}
+[65.131310] (-) TimerEvent: {}
+[65.232466] (-) TimerEvent: {}
+[65.333538] (-) TimerEvent: {}
+[65.434626] (-) TimerEvent: {}
+[65.535781] (-) TimerEvent: {}
+[65.636829] (-) TimerEvent: {}
+[65.738068] (-) TimerEvent: {}
+[65.839311] (-) TimerEvent: {}
+[65.940532] (-) TimerEvent: {}
+[66.041787] (-) TimerEvent: {}
+[66.142952] (-) TimerEvent: {}
+[66.243912] (-) TimerEvent: {}
+[66.344952] (-) TimerEvent: {}
+[66.445853] (-) TimerEvent: {}
+[66.546734] (-) TimerEvent: {}
+[66.647736] (-) TimerEvent: {}
+[66.748773] (-) TimerEvent: {}
+[66.849849] (-) TimerEvent: {}
+[66.950960] (-) TimerEvent: {}
+[67.052329] (-) TimerEvent: {}
+[67.154094] (-) TimerEvent: {}
+[67.255245] (-) TimerEvent: {}
+[67.356393] (-) TimerEvent: {}
+[67.457510] (-) TimerEvent: {}
+[67.558711] (-) TimerEvent: {}
+[67.659802] (-) TimerEvent: {}
+[67.760912] (-) TimerEvent: {}
+[67.862062] (-) TimerEvent: {}
+[67.963252] (-) TimerEvent: {}
+[68.064464] (-) TimerEvent: {}
+[68.165636] (-) TimerEvent: {}
+[68.266760] (-) TimerEvent: {}
+[68.367909] (-) TimerEvent: {}
+[68.469086] (-) TimerEvent: {}
+[68.570277] (-) TimerEvent: {}
+[68.671632] (-) TimerEvent: {}
+[68.772766] (-) TimerEvent: {}
+[68.873907] (-) TimerEvent: {}
+[68.975053] (-) TimerEvent: {}
+[69.076228] (-) TimerEvent: {}
+[69.177364] (-) TimerEvent: {}
+[69.278498] (-) TimerEvent: {}
+[69.379733] (-) TimerEvent: {}
+[69.481154] (-) TimerEvent: {}
+[69.582481] (-) TimerEvent: {}
+[69.683652] (-) TimerEvent: {}
+[69.784754] (-) TimerEvent: {}
+[69.885885] (-) TimerEvent: {}
+[69.987010] (-) TimerEvent: {}
+[70.088247] (-) TimerEvent: {}
+[70.189445] (-) TimerEvent: {}
+[70.290725] (-) TimerEvent: {}
+[70.392601] (-) TimerEvent: {}
+[70.493804] (-) TimerEvent: {}
+[70.596923] (-) TimerEvent: {}
+[70.698191] (-) TimerEvent: {}
+[70.799413] (-) TimerEvent: {}
+[70.900684] (-) TimerEvent: {}
+[71.001868] (-) TimerEvent: {}
+[71.103038] (-) TimerEvent: {}
+[71.204253] (-) TimerEvent: {}
+[71.305445] (-) TimerEvent: {}
+[71.406692] (-) TimerEvent: {}
+[71.507906] (-) TimerEvent: {}
+[71.609072] (-) TimerEvent: {}
+[71.710156] (-) TimerEvent: {}
+[71.811237] (-) TimerEvent: {}
+[71.912303] (-) TimerEvent: {}
+[72.013429] (-) TimerEvent: {}
+[72.114891] (-) TimerEvent: {}
+[72.216035] (-) TimerEvent: {}
+[72.317173] (-) TimerEvent: {}
+[72.418389] (-) TimerEvent: {}
+[72.519626] (-) TimerEvent: {}
+[72.620683] (-) TimerEvent: {}
+[72.721874] (-) TimerEvent: {}
+[72.822973] (-) TimerEvent: {}
+[72.924239] (-) TimerEvent: {}
+[73.025459] (-) TimerEvent: {}
+[73.126721] (-) TimerEvent: {}
+[73.227913] (-) TimerEvent: {}
+[73.329081] (-) TimerEvent: {}
+[73.430247] (-) TimerEvent: {}
+[73.531488] (-) TimerEvent: {}
+[73.632721] (-) TimerEvent: {}
+[73.733897] (-) TimerEvent: {}
+[73.835126] (-) TimerEvent: {}
+[73.936408] (-) TimerEvent: {}
+[74.037706] (-) TimerEvent: {}
+[74.138815] (-) TimerEvent: {}
+[74.239994] (-) TimerEvent: {}
+[74.341221] (-) TimerEvent: {}
+[74.442428] (-) TimerEvent: {}
+[74.543747] (-) TimerEvent: {}
+[74.644925] (-) TimerEvent: {}
+[74.746109] (-) TimerEvent: {}
+[74.847353] (-) TimerEvent: {}
+[74.948535] (-) TimerEvent: {}
+[75.049790] (-) TimerEvent: {}
+[75.151051] (-) TimerEvent: {}
+[75.252280] (-) TimerEvent: {}
+[75.353478] (-) TimerEvent: {}
+[75.454712] (-) TimerEvent: {}
+[75.555839] (-) TimerEvent: {}
+[75.656989] (-) TimerEvent: {}
+[75.758073] (-) TimerEvent: {}
+[75.858961] (-) TimerEvent: {}
+[75.959848] (-) TimerEvent: {}
+[76.060762] (-) TimerEvent: {}
+[76.161776] (-) TimerEvent: {}
+[76.262769] (-) TimerEvent: {}
+[76.363796] (-) TimerEvent: {}
+[76.464781] (-) TimerEvent: {}
+[76.565806] (-) TimerEvent: {}
+[76.668805] (-) TimerEvent: {}
+[76.774079] (-) TimerEvent: {}
+[76.878211] (-) TimerEvent: {}
+[76.979447] (-) TimerEvent: {}
+[77.086074] (-) TimerEvent: {}
+[77.188360] (-) TimerEvent: {}
+[77.292545] (-) TimerEvent: {}
+[77.393781] (-) TimerEvent: {}
+[77.494957] (-) TimerEvent: {}
+[77.596112] (-) TimerEvent: {}
+[77.697030] (-) TimerEvent: {}
+[77.797921] (-) TimerEvent: {}
+[77.898752] (-) TimerEvent: {}
+[77.999914] (-) TimerEvent: {}
+[78.100926] (-) TimerEvent: {}
+[78.203813] (-) TimerEvent: {}
+[78.304765] (-) TimerEvent: {}
+[78.405769] (-) TimerEvent: {}
+[78.506770] (-) TimerEvent: {}
+[78.608002] (-) TimerEvent: {}
+[78.709981] (-) TimerEvent: {}
+[78.810993] (-) TimerEvent: {}
+[78.912137] (-) TimerEvent: {}
+[79.013232] (-) TimerEvent: {}
+[79.114229] (-) TimerEvent: {}
+[79.215380] (-) TimerEvent: {}
+[79.316556] (-) TimerEvent: {}
+[79.417766] (-) TimerEvent: {}
+[79.518887] (-) TimerEvent: {}
+[79.620057] (-) TimerEvent: {}
+[79.721263] (-) TimerEvent: {}
+[79.822477] (-) TimerEvent: {}
+[79.923598] (-) TimerEvent: {}
+[80.024754] (-) TimerEvent: {}
+[80.125927] (-) TimerEvent: {}
+[80.227102] (-) TimerEvent: {}
+[80.328293] (-) TimerEvent: {}
+[80.429497] (-) TimerEvent: {}
+[80.530751] (-) TimerEvent: {}
+[80.631816] (-) TimerEvent: {}
+[80.732984] (-) TimerEvent: {}
+[80.834159] (-) TimerEvent: {}
+[80.935378] (-) TimerEvent: {}
+[81.036611] (-) TimerEvent: {}
+[81.137783] (-) TimerEvent: {}
+[81.239044] (-) TimerEvent: {}
+[81.340225] (-) TimerEvent: {}
+[81.355507] (moveo_moveit) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable move_group_1\x1b[0m\n'}
+[81.440503] (-) TimerEvent: {}
+[81.541774] (-) TimerEvent: {}
+[81.642925] (-) TimerEvent: {}
+[81.744085] (-) TimerEvent: {}
+[81.845255] (-) TimerEvent: {}
+[81.946453] (-) TimerEvent: {}
+[82.047634] (-) TimerEvent: {}
+[82.148782] (-) TimerEvent: {}
+[82.249964] (-) TimerEvent: {}
+[82.351098] (-) TimerEvent: {}
+[82.452260] (-) TimerEvent: {}
+[82.553501] (-) TimerEvent: {}
+[82.654765] (-) TimerEvent: {}
+[82.755961] (-) TimerEvent: {}
+[82.857101] (-) TimerEvent: {}
+[82.958336] (-) TimerEvent: {}
+[83.059487] (-) TimerEvent: {}
+[83.160665] (-) TimerEvent: {}
+[83.261786] (-) TimerEvent: {}
+[83.362973] (-) TimerEvent: {}
+[83.464140] (-) TimerEvent: {}
+[83.565301] (-) TimerEvent: {}
+[83.666422] (-) TimerEvent: {}
+[83.767673] (-) TimerEvent: {}
+[83.868860] (-) TimerEvent: {}
+[83.970278] (-) TimerEvent: {}
+[84.071754] (-) TimerEvent: {}
+[84.172917] (-) TimerEvent: {}
+[84.274071] (-) TimerEvent: {}
+[84.313173] (moveo_moveit) StdoutLine: {'line': b'[ 97%] Built target move_group_1\n'}
+[84.374345] (-) TimerEvent: {}
+[84.475502] (-) TimerEvent: {}
+[84.576670] (-) TimerEvent: {}
+[84.677851] (-) TimerEvent: {}
+[84.778989] (-) TimerEvent: {}
+[84.880102] (-) TimerEvent: {}
+[84.981204] (-) TimerEvent: {}
+[85.082286] (-) TimerEvent: {}
+[85.183388] (-) TimerEvent: {}
+[85.284498] (-) TimerEvent: {}
+[85.385627] (-) TimerEvent: {}
+[85.486716] (-) TimerEvent: {}
+[85.587728] (-) TimerEvent: {}
+[85.688478] (-) TimerEvent: {}
+[85.789235] (-) TimerEvent: {}
+[85.890001] (-) TimerEvent: {}
+[85.990723] (-) TimerEvent: {}
+[86.091460] (-) TimerEvent: {}
+[86.192335] (-) TimerEvent: {}
+[86.293539] (-) TimerEvent: {}
+[86.394648] (-) TimerEvent: {}
+[86.495344] (-) TimerEvent: {}
+[86.596141] (-) TimerEvent: {}
+[86.697157] (-) TimerEvent: {}
+[86.798149] (-) TimerEvent: {}
+[86.899259] (-) TimerEvent: {}
+[87.000376] (-) TimerEvent: {}
+[87.101456] (-) TimerEvent: {}
+[87.202297] (-) TimerEvent: {}
+[87.215834] (moveo_moveit) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable moveit_convert\x1b[0m\n'}
+[87.302510] (-) TimerEvent: {}
+[87.403327] (-) TimerEvent: {}
+[87.504248] (-) TimerEvent: {}
+[87.605128] (-) TimerEvent: {}
+[87.706211] (-) TimerEvent: {}
+[87.807300] (-) TimerEvent: {}
+[87.908401] (-) TimerEvent: {}
+[88.009427] (-) TimerEvent: {}
+[88.110317] (-) TimerEvent: {}
+[88.211155] (-) TimerEvent: {}
+[88.311843] (-) TimerEvent: {}
+[88.412507] (-) TimerEvent: {}
+[88.513197] (-) TimerEvent: {}
+[88.613873] (-) TimerEvent: {}
+[88.714504] (-) TimerEvent: {}
+[88.815278] (-) TimerEvent: {}
+[88.916276] (-) TimerEvent: {}
+[89.017106] (-) TimerEvent: {}
+[89.113345] (moveo_moveit) StdoutLine: {'line': b'[100%] Built target moveit_convert\n'}
+[89.117288] (-) TimerEvent: {}
+[89.169512] (moveo_moveit) CommandEnded: {'returncode': 0}
+[89.172160] (moveo_moveit) JobProgress: {'identifier': 'moveo_moveit', 'progress': 'install'}
+[89.175382] (moveo_moveit) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/moveo_ros2_ws/build/moveo_moveit'], 'cwd': '/home/ros2/moveo_ros2_ws/build/moveo_moveit', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'ros2'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller/lib:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller/lib:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller/lib:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller/lib:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller/lib:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller/lib:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_digital_output_controller/lib:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster/lib:/home/ros2/nextup_controllers/install/nextup_joint_interfaces/lib:/home/ros2/nextup_controllers/install/nextup_controlword_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/moveo_ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1020'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros2/moveo_ros2_ws/install:/home/ros2/nextup_controllers/install:/home/ros2/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros2'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros2-shubham:@/tmp/.ICE-unix/987,unix/ros2-shubham:/tmp/.ICE-unix/987'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7369b8a7_9386_4184_80a6_e8c2ad53785d'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.8PBFM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.214'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ros2/moveo_ros2_ws/build/moveo_moveit'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros2/nextup_controllers/install/nextup_joint_interfaces/local/lib/python3.10/dist-packages:/home/ros2/ros2_ws/install/scanner_service/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble')]), 'shell': False}
+[89.217495] (-) TimerEvent: {}
+[89.218334] (moveo_moveit) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[89.219157] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/rosidl_interfaces/moveo_moveit\n'}
+[89.219937] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.220615] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.221395] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.221857] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__struct.h\n'}
+[89.222364] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__functions.c\n'}
+[89.223031] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__functions.h\n'}
+[89.223748] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.h\n'}
+[89.224364] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_generator_c__visibility_control.h\n'}
+[89.224838] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/arm_joint_state.h\n'}
+[89.225423] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/library_path.sh\n'}
+[89.226193] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/library_path.dsv\n'}
+[89.227110] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_c.so\n'}
+[89.229379] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_c.so" to ""\n'}
+[89.230508] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.231184] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.231940] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.232587] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_c.h\n'}
+[89.233326] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[89.234010] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_c.so\n'}
+[89.235177] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[89.235988] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.236745] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.237450] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.238120] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__struct.hpp\n'}
+[89.238937] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__builder.hpp\n'}
+[89.239544] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.hpp\n'}
+[89.240434] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__traits.hpp\n'}
+[89.240983] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[89.241715] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/arm_joint_state.hpp\n'}
+[89.242632] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.243102] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.243639] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.244278] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[89.244761] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/dds_fastrtps\n'}
+[89.245274] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[89.245816] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so\n'}
+[89.246395] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[89.247130] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.247592] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.248251] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[89.248846] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.249308] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_introspection_c.h\n'}
+[89.249785] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.c\n'}
+[89.250412] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_c.so\n'}
+[89.252113] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_c.so" to ""\n'}
+[89.252668] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_c.so\n'}
+[89.254451] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_c.so" to ""\n'}
+[89.255168] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit\n'}
+[89.255899] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg\n'}
+[89.256455] (moveo_moveit) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail\n'}
+[89.256973] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[89.258318] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.cpp\n'}
+[89.258997] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_cpp.so\n'}
+[89.259833] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[89.260739] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_cpp.so\n'}
+[89.262719] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_cpp.so" to ""\n'}
+[89.263208] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/pythonpath.sh\n'}
+[89.263856] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/pythonpath.dsv\n'}
+[89.264535] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info\n'}
+[89.265375] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[89.266047] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[89.266685] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[89.267250] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[89.268085] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit\n'}
+[89.268911] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_c.c\n'}
+[89.269538] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg\n'}
+[89.270004] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state.py\n'}
+[89.270405] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state_s.c\n'}
+[89.270970] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/__init__.py\n'}
+[89.271590] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.272359] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[89.273035] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.273633] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[89.274300] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.274928] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/libmoveo_moveit__rosidl_generator_py.so\n'}
+[89.275558] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/__init__.py\n'}
+[89.317681] (-) TimerEvent: {}
+[89.418280] (-) TimerEvent: {}
+[89.420875] (moveo_moveit) StdoutLine: {'line': b"Listing '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit'...\n"}
+[89.421522] (moveo_moveit) StdoutLine: {'line': b"Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/__init__.py'...\n"}
+[89.422016] (moveo_moveit) StdoutLine: {'line': b"Listing '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg'...\n"}
+[89.422472] (moveo_moveit) StdoutLine: {'line': b"Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/__init__.py'...\n"}
+[89.422917] (moveo_moveit) StdoutLine: {'line': b"Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state.py'...\n"}
+[89.442376] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.444619] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[89.445995] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.448367] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[89.449796] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[89.452409] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[89.453165] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_py.so\n'}
+[89.455254] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_py.so" to ""\n'}
+[89.455903] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/msg/ArmJointState.idl\n'}
+[89.456744] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/msg/ArmJointState.msg\n'}
+[89.458145] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/move_group_1\n'}
+[89.464725] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/move_group_1" to ""\n'}
+[89.465489] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveit_convert\n'}
+[89.480768] (moveo_moveit) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveit_convert" to ""\n'}
+[89.481448] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveo_objrec_publisher.py\n'}
+[89.482013] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/package_run_dependencies/moveo_moveit\n'}
+[89.482783] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/parent_prefix_path/moveo_moveit\n'}
+[89.483557] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/ament_prefix_path.sh\n'}
+[89.484278] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/ament_prefix_path.dsv\n'}
+[89.484980] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/path.sh\n'}
+[89.485630] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/path.dsv\n'}
+[89.486255] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.bash\n'}
+[89.486904] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.sh\n'}
+[89.487557] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.zsh\n'}
+[89.488225] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.dsv\n'}
+[89.488856] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.dsv\n'}
+[89.489709] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/packages/moveo_moveit\n'}
+[89.490680] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cExport.cmake\n'}
+[89.491366] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cExport-noconfig.cmake\n'}
+[89.492092] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[89.492710] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[89.493435] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cppExport.cmake\n'}
+[89.494138] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[89.494852] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[89.495532] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cExport.cmake\n'}
+[89.496231] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[89.496981] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cExport.cmake\n'}
+[89.497670] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[89.498381] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[89.499070] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[89.499815] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cppExport.cmake\n'}
+[89.500445] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[89.501201] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_pyExport.cmake\n'}
+[89.501910] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_pyExport-noconfig.cmake\n'}
+[89.502554] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake-extras.cmake\n'}
+[89.503216] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[89.503891] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[89.504530] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[89.505197] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[89.505887] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[89.506616] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[89.507304] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveitConfig.cmake\n'}
+[89.507921] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveitConfig-version.cmake\n'}
+[89.508652] (moveo_moveit) StdoutLine: {'line': b'-- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.xml\n'}
+[89.517209] (moveo_moveit) CommandEnded: {'returncode': 0}
+[89.520613] (-) TimerEvent: {}
+[89.585912] (moveo_moveit) JobEnded: {'identifier': 'moveo_moveit', 'rc': 0}
+[89.589119] (-) EventReactorShutdown: {}

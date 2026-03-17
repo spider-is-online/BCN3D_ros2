@@ -1,0 +1,2 @@
+Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit
+Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '1': /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit

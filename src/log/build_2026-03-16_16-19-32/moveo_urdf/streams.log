@@ -1,0 +1,82 @@
+[0.228s] Invoking command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/src/install/moveo_urdf
+[1.091s] -- The C compiler identification is GNU 11.4.0
+[1.556s] -- The CXX compiler identification is GNU 11.4.0
+[1.608s] -- Detecting C compiler ABI info
+[2.305s] -- Detecting C compiler ABI info - done
+[2.362s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.364s] -- Detecting C compile features
+[2.368s] -- Detecting C compile features - done
+[2.388s] -- Detecting CXX compiler ABI info
+[3.071s] -- Detecting CXX compiler ABI info - done
+[3.141s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.142s] -- Detecting CXX compile features
+[3.148s] -- Detecting CXX compile features - done
+[3.182s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.709s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[6.943s] -- Configuring done
+[6.975s] -- Generating done
+[7.007s] -- Build files have been written to: /home/ros2/moveo_ros2_ws/src/build/moveo_urdf
+[7.048s] Invoked command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/src/install/moveo_urdf
+[7.079s] Invoking command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/src/build/moveo_urdf -- -j4 -l4
+[7.522s] Invoked command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/src/build/moveo_urdf -- -j4 -l4
+[7.618s] Invoking command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/src/build/moveo_urdf
+[7.701s] -- Install configuration: ""
+[7.705s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/config
+[7.715s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/config/joint_names_move_urdf.yaml
+[7.716s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch
+[7.724s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__
+[7.724s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo_sdf.launch.cpython-310.pyc
+[7.733s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/display.launch.cpython-310.pyc
+[7.737s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo_old.launch.cpython-310.pyc
+[7.739s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo.launch.cpython-310.pyc
+[7.747s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/display.launch.py
+[7.748s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo_old.launch.py
+[7.749s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo.launch.py
+[7.756s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo_sdf.launch.py
+[7.757s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes
+[7.758s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear.STL
+[7.759s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol.STL
+[7.760s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo_col.STL
+[7.761s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear_col.STL
+[7.762s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo.STL
+[7.762s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_1.STL
+[7.856s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_3.STL
+[7.885s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_5.STL
+[7.922s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol_col.STL
+[7.924s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol.STL
+[7.926s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo.STL
+[7.928s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_4.STL
+[7.997s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_1_col.STL
+[8.019s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo_col.STL
+[8.020s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/base_link_col.STL
+[8.026s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_2.STL
+[8.098s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_5_col.STL
+[8.110s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/base_link.STL
+[8.222s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_4_col.STL
+[8.229s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_3_col.STL
+[8.241s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_2_col.STL
+[8.252s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol_col.STL
+[8.254s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear.STL
+[8.260s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear_col.STL
+[8.264s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/rviz
+[8.265s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/rviz/moveo_urdf.rviz
+[8.267s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf
+[8.268s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_og.urdf
+[8.269s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_new.urdf
+[8.270s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf.urdf
+[8.273s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/package_run_dependencies/moveo_urdf
+[8.276s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/parent_prefix_path/moveo_urdf
+[8.277s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.sh
+[8.280s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.dsv
+[8.282s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/path.sh
+[8.288s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/path.dsv
+[8.289s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.bash
+[8.291s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.sh
+[8.292s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.zsh
+[8.293s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.dsv
+[8.297s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/package.dsv
+[8.298s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/packages/moveo_urdf
+[8.306s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig.cmake
+[8.310s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig-version.cmake
+[8.311s] -- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/package.xml
+[8.320s] Invoked command in '/home/ros2/moveo_ros2_ws/src/build/moveo_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/src/build/moveo_urdf

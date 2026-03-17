@@ -1,0 +1,18 @@
+[0.120s] Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_urdf
+[0.874s] -- The C compiler identification is GNU 11.4.0
+[1.578s] -- The CXX compiler identification is GNU 11.4.0
+[1.654s] -- Detecting C compiler ABI info
+[2.178s] -- Detecting C compiler ABI info - done
+[2.253s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.256s] -- Detecting C compile features
+[2.260s] -- Detecting C compile features - done
+[2.291s] -- Detecting CXX compiler ABI info
+[3.384s] -- Detecting CXX compiler ABI info - done
+[3.458s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.460s] -- Detecting CXX compile features
+[3.464s] -- Detecting CXX compile features - done
+[3.515s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.684s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.918s] -- Configuring done
+[5.936s] -- Generating done
+[5.953s] -- Build files have been written to: /home/ros2/moveo_ros2_ws/build/moveo_urdf

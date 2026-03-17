@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "moveo_moveit__py",
+		"source" : "/home/ros2/moveo_ros2_ws/src/build/moveo_moveit/moveo_moveit__py"
+	}
+}

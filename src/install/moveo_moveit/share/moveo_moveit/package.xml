@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>moveo_moveit</name>
+  <version>1.0.0</version>
+  <description>ROS 2 MoveIt integration and control nodes for the BCN3D Moveo robotic arm.</description>
+
+  <maintainer email="jesse.weisberg@gmail.com">Jesse Weisberg</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>geometry_msgs</depend>
+  <depend>moveit_ros_planning_interface</depend>
+  <depend>rclcpp</depend>
+  <depend>rosidl_default_generators</depend>
+  <depend>rosidl_default_runtime</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>trajectory_msgs</depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

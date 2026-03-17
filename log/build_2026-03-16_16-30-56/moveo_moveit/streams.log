@@ -1,0 +1,244 @@
+[0.065s] Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit
+[0.141s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.877s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.484s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.829s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.883s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.961s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.070s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.218s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.504s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[3.708s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[4.982s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[5.428s] -- Found parameter_traits: 0.6.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[5.927s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.963s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[6.631s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.759s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.976s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.047s] -- Found Threads: TRUE  
+[7.352s] -- Found rclcpp_lifecycle: 16.0.18 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[7.505s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[8.224s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[8.486s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.487s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.724s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[9.986s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[10.187s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[10.461s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[12.536s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[14.376s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[15.056s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[15.209s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[15.234s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[15.407s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[15.408s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[15.409s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[15.410s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[15.553s] -- Found PythonExtra: .so  
+[15.907s] -- Configuring done
+[16.453s] -- Generating done
+[16.580s] -- Build files have been written to: /home/ros2/moveo_ros2_ws/build/moveo_moveit
+[16.654s] Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit
+[16.665s] Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit -- -j4 -l4
+[17.106s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[17.260s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[17.324s] [  8%] [32mBuilding CXX object CMakeFiles/move_group_1.dir/src/move_group_interface_coor_1.cpp.o[0m
+[17.384s] [  8%] Built target ament_cmake_python_copy_moveo_moveit
+[20.158s] [ 11%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_generator_c.dir/rosidl_generator_c/moveo_moveit/msg/detail/arm_joint_state__functions.c.o[0m
+[20.401s] [ 11%] Built target moveo_moveit__cpp
+[20.527s] [ 14%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[20.736s] [ 17%] [32m[1mLinking C shared library libmoveo_moveit__rosidl_generator_c.so[0m
+[21.122s] [ 17%] Built target moveo_moveit__rosidl_generator_c
+[21.217s] [ 20%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[21.322s] running egg_info
+[21.329s] creating moveo_moveit.egg-info
+[21.330s] writing moveo_moveit.egg-info/PKG-INFO
+[21.330s] writing dependency_links to moveo_moveit.egg-info/dependency_links.txt
+[21.333s] writing top-level names to moveo_moveit.egg-info/top_level.txt
+[21.334s] writing manifest file 'moveo_moveit.egg-info/SOURCES.txt'
+[21.370s] reading manifest file 'moveo_moveit.egg-info/SOURCES.txt'
+[21.376s] writing manifest file 'moveo_moveit.egg-info/SOURCES.txt'
+[21.634s] [ 20%] Built target ament_cmake_python_build_moveo_moveit_egg
+[21.751s] [ 22%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[22.906s] [ 25%] [32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/moveo_moveit/msg/arm_joint_state__type_support.cpp.o[0m
+[24.114s] [ 28%] [32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/moveo_moveit/msg/detail/dds_fastrtps/arm_joint_state__type_support.cpp.o[0m
+[24.825s] [ 31%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/moveo_moveit/msg/detail/arm_joint_state__type_support.c.o[0m
+[25.215s] [ 34%] [32m[1mLinking C shared library libmoveo_moveit__rosidl_typesupport_introspection_c.so[0m
+[25.569s] [ 34%] Built target moveo_moveit__rosidl_typesupport_introspection_c
+[25.608s] [ 37%] [32m[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_cpp.so[0m
+[25.670s] [ 40%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[25.996s] [ 40%] Built target moveo_moveit__rosidl_typesupport_cpp
+[26.099s] [ 42%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[27.957s] [ 45%] [32m[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so[0m
+[28.493s] [ 48%] [32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_c.dir/rosidl_typesupport_c/moveo_moveit/msg/arm_joint_state__type_support.cpp.o[0m
+[28.889s] [ 51%] [32m[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_c.so[0m
+[28.907s] [ 51%] Built target moveo_moveit__rosidl_typesupport_fastrtps_cpp
+[29.009s] [ 54%] [32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/moveo_moveit/msg/detail/arm_joint_state__type_support.cpp.o[0m
+[29.211s] [ 57%] [32mBuilding CXX object CMakeFiles/moveit_convert.dir/src/moveit_convert.cpp.o[0m
+[29.482s] [ 57%] Built target moveo_moveit__rosidl_typesupport_c
+[29.588s] [ 60%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[32.701s] [ 62%] [32mBuilding CXX object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/moveo_moveit/msg/detail/arm_joint_state__type_support_c.cpp.o[0m
+[32.758s] [ 65%] [32m[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_introspection_cpp.so[0m
+[33.127s] [ 65%] Built target moveo_moveit__rosidl_typesupport_introspection_cpp
+[35.916s] [ 68%] [32m[1mLinking CXX shared library libmoveo_moveit__rosidl_typesupport_fastrtps_c.so[0m
+[36.605s] [ 68%] Built target moveo_moveit__rosidl_typesupport_fastrtps_c
+[36.859s] [ 68%] Built target moveo_moveit
+[37.117s] [ 71%] [34m[1mGenerating Python code for ROS interfaces[0m
+[41.151s] [ 71%] Built target moveo_moveit__py
+[41.403s] [ 74%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_generator_py.dir/rosidl_generator_py/moveo_moveit/msg/_arm_joint_state_s.c.o[0m
+[42.313s] [ 77%] [32m[1mLinking C shared library rosidl_generator_py/moveo_moveit/libmoveo_moveit__rosidl_generator_py.so[0m
+[42.675s] [ 77%] Built target moveo_moveit__rosidl_generator_py
+[42.941s] [ 80%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[43.012s] [ 82%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[43.984s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[43.987s] [ 88%] [32m[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[44.346s] [ 88%] Built target moveo_moveit__rosidl_typesupport_introspection_c__pyext
+[44.371s] [ 88%] Built target moveo_moveit__rosidl_typesupport_fastrtps_c__pyext
+[44.582s] [ 91%] [32mBuilding C object CMakeFiles/moveo_moveit__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_c.c.o[0m
+[45.688s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[46.104s] [ 94%] Built target moveo_moveit__rosidl_typesupport_c__pyext
+[81.322s] [ 97%] [32m[1mLinking CXX executable move_group_1[0m
+[84.279s] [ 97%] Built target move_group_1
+[87.182s] [100%] [32m[1mLinking CXX executable moveit_convert[0m
+[89.079s] [100%] Built target moveit_convert
+[89.136s] Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit -- -j4 -l4
+[89.143s] Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit
+[89.184s] -- Install configuration: ""
+[89.185s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/rosidl_interfaces/moveo_moveit
+[89.186s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.186s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.187s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.187s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__struct.h
+[89.188s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__functions.c
+[89.189s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__functions.h
+[89.190s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.h
+[89.190s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_generator_c__visibility_control.h
+[89.190s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/arm_joint_state.h
+[89.191s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/library_path.sh
+[89.192s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/library_path.dsv
+[89.193s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_c.so
+[89.195s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_c.so" to ""
+[89.196s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.197s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.198s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.198s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_c.h
+[89.199s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[89.200s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_c.so
+[89.201s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_c.so" to ""
+[89.202s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.203s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.203s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.204s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__struct.hpp
+[89.205s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__builder.hpp
+[89.206s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.hpp
+[89.206s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__traits.hpp
+[89.207s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_generator_cpp__visibility_control.hpp
+[89.208s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/arm_joint_state.hpp
+[89.208s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.209s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.209s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.210s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_fastrtps_cpp.hpp
+[89.210s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/dds_fastrtps
+[89.211s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[89.212s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so
+[89.212s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_fastrtps_cpp.so" to ""
+[89.213s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.213s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.214s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[89.215s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.215s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_introspection_c.h
+[89.216s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.c
+[89.216s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_c.so
+[89.218s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_c.so" to ""
+[89.218s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_c.so
+[89.220s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_c.so" to ""
+[89.221s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit
+[89.222s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg
+[89.222s] -- Up-to-date: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail
+[89.223s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__rosidl_typesupport_introspection_cpp.hpp
+[89.224s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/include/moveo_moveit/moveo_moveit/msg/detail/arm_joint_state__type_support.cpp
+[89.225s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_cpp.so
+[89.226s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_introspection_cpp.so" to ""
+[89.226s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_cpp.so
+[89.228s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_typesupport_cpp.so" to ""
+[89.229s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/pythonpath.sh
+[89.229s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/pythonpath.dsv
+[89.230s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info
+[89.231s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/dependency_links.txt
+[89.232s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/PKG-INFO
+[89.232s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/top_level.txt
+[89.233s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit-1.0.0-py3.10.egg-info/SOURCES.txt
+[89.234s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit
+[89.235s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_c.c
+[89.235s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg
+[89.236s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state.py
+[89.236s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state_s.c
+[89.237s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/__init__.py
+[89.237s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[89.238s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_fastrtps_c.c
+[89.239s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[89.239s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/_moveo_moveit_s.ep.rosidl_typesupport_introspection_c.c
+[89.240s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[89.241s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/libmoveo_moveit__rosidl_generator_py.so
+[89.241s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/__init__.py
+[89.387s] Listing '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit'...
+[89.387s] Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/__init__.py'...
+[89.388s] Listing '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg'...
+[89.388s] Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/__init__.py'...
+[89.389s] Compiling '/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/msg/_arm_joint_state.py'...
+[89.408s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[89.410s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[89.412s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[89.414s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[89.415s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[89.418s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/local/lib/python3.10/dist-packages/moveo_moveit/moveo_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[89.419s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_py.so
+[89.421s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/libmoveo_moveit__rosidl_generator_py.so" to ""
+[89.421s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/msg/ArmJointState.idl
+[89.422s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/msg/ArmJointState.msg
+[89.424s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/move_group_1
+[89.431s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/move_group_1" to ""
+[89.431s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveit_convert
+[89.447s] -- Set runtime path of "/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveit_convert" to ""
+[89.447s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/moveo_moveit/moveo_objrec_publisher.py
+[89.448s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/package_run_dependencies/moveo_moveit
+[89.448s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/parent_prefix_path/moveo_moveit
+[89.449s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/ament_prefix_path.sh
+[89.450s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/ament_prefix_path.dsv
+[89.451s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/path.sh
+[89.451s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/environment/path.dsv
+[89.452s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.bash
+[89.452s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.sh
+[89.453s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.zsh
+[89.454s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/local_setup.dsv
+[89.454s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.dsv
+[89.455s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/ament_index/resource_index/packages/moveo_moveit
+[89.456s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cExport.cmake
+[89.457s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cExport-noconfig.cmake
+[89.458s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cExport.cmake
+[89.458s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[89.459s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_cppExport.cmake
+[89.460s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cppExport.cmake
+[89.460s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[89.461s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cExport.cmake
+[89.462s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[89.463s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cExport.cmake
+[89.463s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cExport-noconfig.cmake
+[89.464s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cppExport.cmake
+[89.465s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[89.465s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cppExport.cmake
+[89.466s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveit__rosidl_typesupport_cppExport-noconfig.cmake
+[89.467s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_pyExport.cmake
+[89.467s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/export_moveo_moveit__rosidl_generator_pyExport-noconfig.cmake
+[89.468s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake-extras.cmake
+[89.469s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_include_directories-extras.cmake
+[89.469s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_libraries-extras.cmake
+[89.470s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_targets-extras.cmake
+[89.471s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[89.471s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/ament_cmake_export_dependencies-extras.cmake
+[89.472s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[89.473s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveitConfig.cmake
+[89.473s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/cmake/moveo_moveitConfig-version.cmake
+[89.474s] -- Installing: /home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.xml
+[89.485s] Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit

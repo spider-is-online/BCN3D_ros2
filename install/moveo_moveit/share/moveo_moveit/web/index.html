@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moveo Cockpit</title>
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">BCN3D MOVEO</p>
+          <h1>Moveo Cockpit</h1>
+          <p class="lede">
+            Live browser control for joint targets, Cartesian moves, and quick jogging while MoveIt
+            handles IK and execution.
+          </p>
+          <div class="hero-actions">
+            <button id="homeButton" class="accent-button" type="button">Go Home</button>
+            <button id="syncAllButton" class="ghost-button" type="button">Sync Drafts</button>
+            <button id="useCurrentPoseTopButton" class="ghost-button" type="button">Load Live Pose</button>
+          </div>
+        </div>
+
+        <div class="status-card">
+          <div class="status-topline">
+            <p class="label">Status</p>
+            <span class="hint-chip">Shortcut: `H`</span>
+          </div>
+          <p id="statusText" class="status-text">Connecting…</p>
+          <div class="status-badges">
+            <span id="ikBadge" class="badge">IK</span>
+            <span id="trajBadge" class="badge">Trajectory</span>
+          </div>
+          <p class="status-hint">Arrow keys jog X/Y, PageUp/PageDown jog Z, Enter sends the pose draft.</p>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="label">Joint Control</p>
+              <h2>Arm Draft</h2>
+            </div>
+            <div class="panel-head-actions">
+              <button id="loadHomeDraftButton" class="ghost-button" type="button">Load Home Draft</button>
+              <button id="syncJointsButton" class="ghost-button" type="button">Sync to Robot</button>
+            </div>
+          </div>
+          <div class="panel-intro">
+            <span class="micro-chip">Drag sliders, type exact radians, or use jog buttons.</span>
+            <span class="micro-chip">Live and draft values stay visible together.</span>
+          </div>
+          <div id="jointControls" class="joint-stack"></div>
+          <div class="panel-actions">
+            <label class="inline-field">
+              <span>Move Time</span>
+              <input id="jointMoveTime" type="number" min="0.5" max="10" step="0.1" value="2.0" />
+            </label>
+            <button id="resetJointDraftButton" class="ghost-button" type="button">Reset Draft</button>
+            <button id="sendJointButton" class="accent-button" type="button">Move Joints</button>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="label">Cartesian Control</p>
+              <h2>Tool Pose</h2>
+            </div>
+            <div class="panel-head-actions">
+              <button id="useCurrentPoseButton" class="ghost-button" type="button">Use Current Pose</button>
+              <button id="resetPoseDraftButton" class="ghost-button" type="button">Reset Draft</button>
+            </div>
+          </div>
+          <div class="panel-intro">
+            <span class="micro-chip">Keep the live orientation or draft your own roll, pitch, and yaw.</span>
+            <span class="micro-chip">Translation and orientation jogging are available below.</span>
+          </div>
+
+          <div class="pose-grid">
+            <label>
+              <span>X</span>
+              <input id="poseX" type="number" step="0.005" />
+            </label>
+            <label>
+              <span>Y</span>
+              <input id="poseY" type="number" step="0.005" />
+            </label>
+            <label>
+              <span>Z</span>
+              <input id="poseZ" type="number" step="0.005" />
+            </label>
+            <label>
+              <span>Roll</span>
+              <input id="poseRoll" type="number" step="0.05" />
+            </label>
+            <label>
+              <span>Pitch</span>
+              <input id="posePitch" type="number" step="0.05" />
+            </label>
+            <label>
+              <span>Yaw</span>
+              <input id="poseYaw" type="number" step="0.05" />
+            </label>
+          </div>
+
+          <div class="checkbox-row">
+            <label class="toggle">
+              <input id="keepOrientation" type="checkbox" checked />
+              <span>Keep current orientation</span>
+            </label>
+            <label class="toggle">
+              <input id="avoidCollisions" type="checkbox" checked />
+              <span>Collision-aware IK</span>
+            </label>
+          </div>
+
+          <div class="nudge-block">
+            <div class="nudge-head">
+              <p class="label">Translation Jog</p>
+              <label class="inline-field">
+                <span>Step</span>
+                <input id="nudgeStep" type="number" min="0.001" max="0.1" step="0.001" value="0.02" />
+              </label>
+            </div>
+            <div class="nudge-grid">
+              <button class="nudge-button" data-axis="x" data-direction="1" type="button">+X</button>
+              <button class="nudge-button" data-axis="x" data-direction="-1" type="button">-X</button>
+              <button class="nudge-button" data-axis="y" data-direction="1" type="button">+Y</button>
+              <button class="nudge-button" data-axis="y" data-direction="-1" type="button">-Y</button>
+              <button class="nudge-button" data-axis="z" data-direction="1" type="button">+Z</button>
+              <button class="nudge-button" data-axis="z" data-direction="-1" type="button">-Z</button>
+            </div>
+          </div>
+
+          <div class="nudge-block">
+            <div class="nudge-head">
+              <p class="label">Orientation Jog</p>
+              <label class="inline-field">
+                <span>Step</span>
+                <input id="angleStep" type="number" min="0.01" max="0.5" step="0.01" value="0.10" />
+              </label>
+            </div>
+            <div class="nudge-grid">
+              <button class="orientation-button" data-angle="roll" data-direction="1" type="button">+Roll</button>
+              <button class="orientation-button" data-angle="roll" data-direction="-1" type="button">-Roll</button>
+              <button class="orientation-button" data-angle="pitch" data-direction="1" type="button">+Pitch</button>
+              <button class="orientation-button" data-angle="pitch" data-direction="-1" type="button">-Pitch</button>
+              <button class="orientation-button" data-angle="yaw" data-direction="1" type="button">+Yaw</button>
+              <button class="orientation-button" data-angle="yaw" data-direction="-1" type="button">-Yaw</button>
+            </div>
+          </div>
+
+          <div class="panel-actions">
+            <label class="inline-field">
+              <span>Move Time</span>
+              <input id="poseMoveTime" type="number" min="0.5" max="10" step="0.1" value="2.5" />
+            </label>
+            <button id="sendPoseButton" class="accent-button" type="button">Move To Pose</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="grid bottom-grid">
+        <article class="panel compact">
+          <p class="label">Live Joint Readback</p>
+          <div id="jointReadback" class="readback-grid"></div>
+        </article>
+        <article class="panel compact">
+          <p class="label">Live Tool Pose</p>
+          <div id="poseReadback" class="readback-grid"></div>
+        </article>
+        <article class="panel compact">
+          <p class="label">Recent Actions</p>
+          <div id="activityFeed" class="activity-feed"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_urdf

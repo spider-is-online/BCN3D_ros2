@@ -1,0 +1,41 @@
+[0.132s] Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit
+[0.239s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.240s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.248s]   CMake.
+[0.249s] 
+[0.250s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.259s]   CMake that the project does not need compatibility with older versions.
+[0.268s] 
+[0.270s] [0m
+[0.803s] -- The C compiler identification is GNU 11.4.0
+[1.542s] -- The CXX compiler identification is GNU 11.4.0
+[1.614s] -- Detecting C compiler ABI info
+[2.151s] -- Detecting C compiler ABI info - done
+[2.239s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.244s] -- Detecting C compile features
+[2.247s] -- Detecting C compile features - done
+[2.284s] -- Detecting CXX compiler ABI info
+[3.368s] -- Detecting CXX compiler ABI info - done
+[3.455s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.464s] -- Detecting CXX compile features
+[3.469s] -- Detecting CXX compile features - done
+[3.646s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[3.648s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[3.651s]   asked CMake to find a package configuration file provided by "catkin", but
+[3.651s]   CMake did not find one.
+[3.656s] 
+[3.657s]   Could not find a package configuration file provided by "catkin" with any
+[3.657s]   of the following names:
+[3.658s] 
+[3.658s]     catkinConfig.cmake
+[3.678s]     catkin-config.cmake
+[3.688s] 
+[3.689s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[3.689s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[3.690s]   provides a separate development package or SDK, be sure it has been
+[3.690s]   installed.
+[3.698s] 
+[3.699s] [0m
+[3.699s] -- Configuring incomplete, errors occurred!
+[3.700s] See also "/home/ros2/moveo_ros2_ws/build/moveo_moveit/CMakeFiles/CMakeOutput.log".
+[3.706s] Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '1': /usr/bin/cmake /home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/ros2/moveo_ros2_ws/install/moveo_moveit

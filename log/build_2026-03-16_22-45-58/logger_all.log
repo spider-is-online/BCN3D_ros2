@@ -1,0 +1,647 @@
+[0.231s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'moveo_urdf', 'moveo_moveit', 'moveo_moveit_config']
+[0.231s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['moveo_urdf', 'moveo_moveit', 'moveo_moveit_config'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7009500fdb70>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7009500fd600>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7009500fd600>>)
+[0.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.701s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.701s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.701s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ros2/moveo_ros2_ws'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.701s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.702s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.747s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.748s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.748s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.748s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.748s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.749s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.749s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.749s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.749s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.750s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.751s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.752s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'ignore'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'ignore_ament_install'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['colcon_pkg']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'colcon_pkg'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['colcon_meta']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'colcon_meta'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['ros']
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'ros'
+[0.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['cmake', 'python']
+[0.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'cmake'
+[0.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'python'
+[0.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extensions ['python_setup_py']
+[0.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros) by extension 'python_setup_py'
+[0.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extension 'ignore'
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extension 'ignore_ament_install'
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extensions ['colcon_pkg']
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extension 'colcon_pkg'
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extensions ['colcon_meta']
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extension 'colcon_meta'
+[0.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extensions ['ros']
+[0.756s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit) by extension 'ros'
+[0.761s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveo_ros/moveo_moveit' with type 'ros.ament_cmake' and name 'moveo_moveit'
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extension 'ignore'
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extension 'ignore_ament_install'
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extensions ['colcon_pkg']
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extension 'colcon_pkg'
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extensions ['colcon_meta']
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extension 'colcon_meta'
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extensions ['ros']
+[0.762s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_moveit_config) by extension 'ros'
+[0.767s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveo_ros/moveo_moveit_config' with type 'ros.ament_cmake' and name 'moveo_moveit_config'
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extension 'ignore'
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extension 'ignore_ament_install'
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extensions ['colcon_pkg']
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extension 'colcon_pkg'
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extensions ['colcon_meta']
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extension 'colcon_meta'
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extensions ['ros']
+[0.768s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/moveo_urdf) by extension 'ros'
+[0.771s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveo_ros/moveo_urdf' with type 'ros.ament_cmake' and name 'moveo_urdf'
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['ignore', 'ignore_ament_install']
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'ignore'
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'ignore_ament_install'
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['colcon_pkg']
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'colcon_pkg'
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['colcon_meta']
+[0.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'colcon_meta'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['ros']
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'ros'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['cmake', 'python']
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'cmake'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'python'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extensions ['python_setup_py']
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app) by extension 'python_setup_py'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'ignore'
+[0.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'ignore_ament_install'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['colcon_pkg']
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'colcon_pkg'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['colcon_meta']
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'colcon_meta'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['ros']
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'ros'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['cmake', 'python']
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'cmake'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'python'
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extensions ['python_setup_py']
+[0.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection) by extension 'python_setup_py'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'ignore'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'ignore_ament_install'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['colcon_pkg']
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'colcon_pkg'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['colcon_meta']
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'colcon_meta'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['ros']
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'ros'
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['cmake', 'python']
+[0.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'cmake'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'python'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extensions ['python_setup_py']
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/__pycache__) by extension 'python_setup_py'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['ignore', 'ignore_ament_install']
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'ignore'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'ignore_ament_install'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['colcon_pkg']
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'colcon_pkg'
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['colcon_meta']
+[0.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'colcon_meta'
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['ros']
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'ros'
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['cmake', 'python']
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'cmake'
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'python'
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extensions ['python_setup_py']
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/anchor_generators) by extension 'python_setup_py'
+[0.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['ignore', 'ignore_ament_install']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'ignore'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'ignore_ament_install'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['colcon_pkg']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'colcon_pkg'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['colcon_meta']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'colcon_meta'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['ros']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'ros'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['cmake', 'python']
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'cmake'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'python'
+[0.777s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extensions ['python_setup_py']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/box_coders) by extension 'python_setup_py'
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['ignore', 'ignore_ament_install']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'ignore'
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'ignore_ament_install'
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['colcon_pkg']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'colcon_pkg'
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['colcon_meta']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'colcon_meta'
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['ros']
+[0.778s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'ros'
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['cmake', 'python']
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'cmake'
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'python'
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extensions ['python_setup_py']
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/builders) by extension 'python_setup_py'
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['ignore', 'ignore_ament_install']
+[0.779s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'ignore'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'ignore_ament_install'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['colcon_pkg']
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'colcon_pkg'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['colcon_meta']
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'colcon_meta'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['ros']
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'ros'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['cmake', 'python']
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'cmake'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'python'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extensions ['python_setup_py']
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/core) by extension 'python_setup_py'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['ignore', 'ignore_ament_install']
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'ignore'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'ignore_ament_install'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['colcon_pkg']
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'colcon_pkg'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['colcon_meta']
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'colcon_meta'
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['ros']
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'ros'
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['cmake', 'python']
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'cmake'
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'python'
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extensions ['python_setup_py']
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data) by extension 'python_setup_py'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['ignore', 'ignore_ament_install']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'ignore'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'ignore_ament_install'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['colcon_pkg']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'colcon_pkg'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['colcon_meta']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'colcon_meta'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['ros']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'ros'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['cmake', 'python']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'cmake'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'python'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extensions ['python_setup_py']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/data_decoders) by extension 'python_setup_py'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['ignore', 'ignore_ament_install']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'ignore'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'ignore_ament_install'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['colcon_pkg']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'colcon_pkg'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['colcon_meta']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'colcon_meta'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['ros']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'ros'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['cmake', 'python']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'cmake'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'python'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extensions ['python_setup_py']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc) by extension 'python_setup_py'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['ignore', 'ignore_ament_install']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'ignore'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'ignore_ament_install'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['colcon_pkg']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'colcon_pkg'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['colcon_meta']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'colcon_meta'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['ros']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'ros'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['cmake', 'python']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'cmake'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'python'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extensions ['python_setup_py']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/g3doc/img) by extension 'python_setup_py'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['ignore', 'ignore_ament_install']
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'ignore'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'ignore_ament_install'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['colcon_pkg']
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'colcon_pkg'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['colcon_meta']
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'colcon_meta'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['ros']
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'ros'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['cmake', 'python']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'cmake'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'python'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extensions ['python_setup_py']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/matchers) by extension 'python_setup_py'
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['ignore', 'ignore_ament_install']
+[0.789s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'ignore'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'ignore_ament_install'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['colcon_pkg']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'colcon_pkg'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['colcon_meta']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'colcon_meta'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['ros']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'ros'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['cmake', 'python']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'cmake'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'python'
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extensions ['python_setup_py']
+[0.790s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/meta_architectures) by extension 'python_setup_py'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['ignore', 'ignore_ament_install']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'ignore'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'ignore_ament_install'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['colcon_pkg']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'colcon_pkg'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['colcon_meta']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'colcon_meta'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['ros']
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'ros'
+[0.791s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['cmake', 'python']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'cmake'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'python'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extensions ['python_setup_py']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/models) by extension 'python_setup_py'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['ignore', 'ignore_ament_install']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'ignore'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'ignore_ament_install'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['colcon_pkg']
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'colcon_pkg'
+[0.792s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['colcon_meta']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'colcon_meta'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['ros']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'ros'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['cmake', 'python']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'cmake'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'python'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extensions ['python_setup_py']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos) by extension 'python_setup_py'
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.793s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'ignore'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'ignore_ament_install'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['colcon_pkg']
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'colcon_pkg'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['colcon_meta']
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'colcon_meta'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['ros']
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'ros'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['cmake', 'python']
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'cmake'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'python'
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extensions ['python_setup_py']
+[0.794s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/protos/__pycache__) by extension 'python_setup_py'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['ignore', 'ignore_ament_install']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'ignore'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'ignore_ament_install'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['colcon_pkg']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'colcon_pkg'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['colcon_meta']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'colcon_meta'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['ros']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'ros'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['cmake', 'python']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'cmake'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'python'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extensions ['python_setup_py']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples) by extension 'python_setup_py'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['ignore', 'ignore_ament_install']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'ignore'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'ignore_ament_install'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['colcon_pkg']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'colcon_pkg'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['colcon_meta']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'colcon_meta'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['ros']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'ros'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['cmake', 'python']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'cmake'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'python'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extensions ['python_setup_py']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/cloud) by extension 'python_setup_py'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['ignore', 'ignore_ament_install']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'ignore'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'ignore_ament_install'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['colcon_pkg']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'colcon_pkg'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['colcon_meta']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'colcon_meta'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['ros']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'ros'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['cmake', 'python']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'cmake'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'python'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extensions ['python_setup_py']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/samples/configs) by extension 'python_setup_py'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['ignore', 'ignore_ament_install']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'ignore'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'ignore_ament_install'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['colcon_pkg']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'colcon_pkg'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['colcon_meta']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'colcon_meta'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['ros']
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'ros'
+[0.799s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['cmake', 'python']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'cmake'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'python'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extensions ['python_setup_py']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/ssd_mobilenet_v1_coco_11_06_2017) by extension 'python_setup_py'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['ignore', 'ignore_ament_install']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'ignore'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'ignore_ament_install'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['colcon_pkg']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'colcon_pkg'
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['colcon_meta']
+[0.800s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'colcon_meta'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['ros']
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'ros'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['cmake', 'python']
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'cmake'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'python'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extensions ['python_setup_py']
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/test_images) by extension 'python_setup_py'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'ignore'
+[0.801s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'ignore_ament_install'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['colcon_pkg']
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'colcon_pkg'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['colcon_meta']
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'colcon_meta'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['ros']
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'ros'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['cmake', 'python']
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'cmake'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'python'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extensions ['python_setup_py']
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils) by extension 'python_setup_py'
+[0.802s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'ignore'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'ignore_ament_install'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['colcon_pkg']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'colcon_pkg'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['colcon_meta']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'colcon_meta'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['ros']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'ros'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['cmake', 'python']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'cmake'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'python'
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extensions ['python_setup_py']
+[0.803s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/object_detection/utils/__pycache__) by extension 'python_setup_py'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'ignore'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'ignore_ament_install'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['colcon_pkg']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'colcon_pkg'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['colcon_meta']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'colcon_meta'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['ros']
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'ros'
+[0.804s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['cmake', 'python']
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'cmake'
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'python'
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extensions ['python_setup_py']
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils) by extension 'python_setup_py'
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.805s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'ignore'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'ignore_ament_install'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['colcon_pkg']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'colcon_pkg'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['colcon_meta']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'colcon_meta'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['ros']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'ros'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['cmake', 'python']
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'cmake'
+[0.806s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'python'
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extensions ['python_setup_py']
+[0.807s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveo_ros/object_detector_app/utils/__pycache__) by extension 'python_setup_py'
+[0.807s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.807s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.807s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.807s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.807s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.848s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.848s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.853s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 13 installed packages in /home/ros2/nextup_controllers/install
+[0.854s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/ros2/ros2_ws/install
+[0.857s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 397 installed packages in /opt/ros/humble
+[0.860s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_args' from command line to 'None'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_target' from command line to 'None'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.970s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.970s] DEBUG:colcon.colcon_core.verb:Building package 'moveo_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros2/moveo_ros2_ws/build/moveo_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros2/moveo_ros2_ws/install/moveo_moveit', 'merge_install': False, 'path': '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_args' from command line to 'None'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_target' from command line to 'None'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_clean_cache' from command line to 'False'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_clean_first' from command line to 'False'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'cmake_force_configure' from command line to 'False'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'ament_cmake_args' from command line to 'None'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'catkin_cmake_args' from command line to 'None'
+[0.971s] Level 5:colcon.colcon_core.verb:set package 'moveo_urdf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.971s] DEBUG:colcon.colcon_core.verb:Building package 'moveo_urdf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros2/moveo_ros2_ws/build/moveo_urdf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros2/moveo_ros2_ws/install/moveo_urdf', 'merge_install': False, 'path': '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf', 'symlink_install': False, 'test_result_base': None}
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.972s] Level 5:colcon.colcon_core.verb:set package 'moveo_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.972s] DEBUG:colcon.colcon_core.verb:Building package 'moveo_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config', 'merge_install': False, 'path': '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[0.973s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.974s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.974s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf' with build type 'ament_cmake'
+[0.975s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_urdf'
+[0.979s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.979s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.979s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.989s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit' with build type 'ament_cmake'
+[0.990s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit'
+[0.990s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.990s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.013s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_urdf -- -j4 -l4
+[1.020s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit -- -j4 -l4
+[1.106s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_urdf -- -j4 -l4
+[1.138s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_urdf
+[1.185s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_urdf)
+[1.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_urdf
+[1.198s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf' for CMake module files
+[1.200s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf' for CMake config files
+[1.201s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_urdf', 'cmake_prefix_path')
+[1.207s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.ps1'
+[1.209s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.dsv'
+[1.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.sh'
+[1.214s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/bin'
+[1.214s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/lib/pkgconfig/moveo_urdf.pc'
+[1.215s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/lib/python3.10/site-packages'
+[1.216s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/bin'
+[1.217s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.ps1'
+[1.220s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.dsv'
+[1.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.sh'
+[1.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.bash'
+[1.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.zsh'
+[1.231s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/colcon-core/packages/moveo_urdf)
+[1.233s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_urdf)
+[1.234s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf' for CMake module files
+[1.236s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf' for CMake config files
+[1.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_urdf', 'cmake_prefix_path')
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.ps1'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.dsv'
+[1.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/hook/cmake_prefix_path.sh'
+[1.243s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/bin'
+[1.243s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/lib/pkgconfig/moveo_urdf.pc'
+[1.244s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/lib/python3.10/site-packages'
+[1.245s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_urdf/bin'
+[1.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.ps1'
+[1.248s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.dsv'
+[1.249s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.sh'
+[1.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.bash'
+[1.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/moveo_urdf/package.zsh'
+[1.254s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_urdf/share/colcon-core/packages/moveo_urdf)
+[1.258s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit_config' with build type 'ament_cmake'
+[1.258s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ros2/moveo_ros2_ws/src/moveo_ros/moveo_moveit_config'
+[1.261s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.263s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config': AMENT_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit_config -- -j4 -l4
+[1.563s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit_config -- -j4 -l4
+[1.583s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config': AMENT_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit_config
+[1.636s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_moveit_config)
+[1.637s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config' for CMake module files
+[1.640s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros2/moveo_ros2_ws/install/moveo_urdf:/home/ros2/nextup_controllers/install/nextup_sethomingoffset_controller:/home/ros2/nextup_controllers/install/nextup_reset_fault_controller:/home/ros2/nextup_controllers/install/nextup_modeofoperation_controller:/home/ros2/nextup_controllers/install/nextup_modeofhoming_controller:/home/ros2/nextup_controllers/install/nextup_mode_reset_controller:/home/ros2/nextup_controllers/install/nextup_manaul_velocity_controller:/home/ros2/nextup_controllers/install/nextup_joint_state_broadcaster:/home/ros2/nextup_controllers/install/nextup_emergency_trigger_controller:/home/ros2/nextup_controllers/install/nextup_driver_status_broadcaster:/home/ros2/nextup_controllers/install/nextup_digital_output_controller:/home/ros2/nextup_controllers/install/nextup_digital_input_broadcaster:/home/ros2/nextup_controllers/install/nextup_joint_interfaces:/home/ros2/nextup_controllers/install/nextup_controlword_controller:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit_config
+[1.641s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config' for CMake config files
+[1.642s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit_config', 'cmake_prefix_path')
+[1.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.ps1'
+[1.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.dsv'
+[1.646s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.sh'
+[1.647s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/bin'
+[1.647s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/lib/pkgconfig/moveo_moveit_config.pc'
+[1.648s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/lib/python3.10/site-packages'
+[1.649s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/bin'
+[1.650s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.ps1'
+[1.652s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.dsv'
+[1.653s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.sh'
+[1.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.bash'
+[1.655s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.zsh'
+[1.656s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/colcon-core/packages/moveo_moveit_config)
+[1.658s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_moveit_config)
+[1.659s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config' for CMake module files
+[1.661s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config' for CMake config files
+[1.662s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit_config', 'cmake_prefix_path')
+[1.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.ps1'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.dsv'
+[1.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/hook/cmake_prefix_path.sh'
+[1.667s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/bin'
+[1.668s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/lib/pkgconfig/moveo_moveit_config.pc'
+[1.669s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/lib/python3.10/site-packages'
+[1.670s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/bin'
+[1.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.ps1'
+[1.673s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.dsv'
+[1.675s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.sh'
+[1.676s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.bash'
+[1.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/moveo_moveit_config/package.zsh'
+[1.679s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_moveit_config/share/colcon-core/packages/moveo_moveit_config)
+[2.624s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --build /home/ros2/moveo_ros2_ws/build/moveo_moveit -- -j4 -l4
+[2.627s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit
+[2.750s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_moveit)
+[2.751s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit' for CMake module files
+[2.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros2/moveo_ros2_ws/build/moveo_moveit' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros2/ros2_ws/install/scanner_service:/opt/ros/humble /usr/bin/cmake --install /home/ros2/moveo_ros2_ws/build/moveo_moveit
+[2.758s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit' for CMake config files
+[2.759s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit', 'cmake_prefix_path')
+[2.759s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.ps1'
+[2.760s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.dsv'
+[2.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.sh'
+[2.761s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib'
+[2.762s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit', 'ld_library_path_lib')
+[2.762s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.ps1'
+[3.117s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.dsv'
+[3.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.sh'
+[3.254s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/bin'
+[3.254s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/pkgconfig/moveo_moveit.pc'
+[3.256s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/python3.10/site-packages'
+[3.259s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/bin'
+[3.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.ps1'
+[3.266s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.dsv'
+[3.412s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.sh'
+[3.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.bash'
+[3.417s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.zsh'
+[3.418s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/colcon-core/packages/moveo_moveit)
+[3.421s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(moveo_moveit)
+[3.423s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit' for CMake module files
+[3.426s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit' for CMake config files
+[3.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit', 'cmake_prefix_path')
+[3.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.ps1'
+[3.432s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.dsv'
+[3.433s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/cmake_prefix_path.sh'
+[3.436s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib'
+[3.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('moveo_moveit', 'ld_library_path_lib')
+[3.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.ps1'
+[3.439s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.dsv'
+[3.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/hook/ld_library_path_lib.sh'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/bin'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/pkgconfig/moveo_moveit.pc'
+[3.443s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/lib/python3.10/site-packages'
+[3.444s] Level 1:colcon.colcon_core.environment:checking '/home/ros2/moveo_ros2_ws/install/moveo_moveit/bin'
+[3.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.ps1'
+[3.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.dsv'
+[3.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.sh'
+[3.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.bash'
+[3.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/moveo_moveit/package.zsh'
+[3.553s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros2/moveo_ros2_ws/install/moveo_moveit/share/colcon-core/packages/moveo_moveit)
+[3.554s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.555s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.556s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.556s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.575s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.575s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.575s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.593s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.594s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros2/moveo_ros2_ws/install/local_setup.ps1'
+[3.596s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ros2/moveo_ros2_ws/install/_local_setup_util_ps1.py'
+[3.599s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros2/moveo_ros2_ws/install/setup.ps1'
+[3.603s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros2/moveo_ros2_ws/install/local_setup.sh'
+[3.605s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ros2/moveo_ros2_ws/install/_local_setup_util_sh.py'
+[3.606s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros2/moveo_ros2_ws/install/setup.sh'
+[3.609s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros2/moveo_ros2_ws/install/local_setup.bash'
+[3.611s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros2/moveo_ros2_ws/install/setup.bash'
+[3.615s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros2/moveo_ros2_ws/install/local_setup.zsh'
+[3.616s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros2/moveo_ros2_ws/install/setup.zsh'

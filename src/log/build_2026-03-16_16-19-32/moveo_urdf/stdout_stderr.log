@@ -1,0 +1,76 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ros2/moveo_ros2_ws/src/build/moveo_urdf
+-- Install configuration: ""
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/config
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/config/joint_names_move_urdf.yaml
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo_sdf.launch.cpython-310.pyc
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/display.launch.cpython-310.pyc
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo_old.launch.cpython-310.pyc
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/__pycache__/gazebo.launch.cpython-310.pyc
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/display.launch.py
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo_old.launch.py
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo.launch.py
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/launch/gazebo_sdf.launch.py
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Idol_Gear_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Servo.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_1.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_3.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_5.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Idol.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_4.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_1_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Pivot_Arm_Gripper_Servo_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/base_link_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_2.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_5_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/base_link.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_4_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_3_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Link_2_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Tip_Gripper_Idol_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/meshes/Gripper_Servo_Gear_col.STL
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/rviz
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/rviz/moveo_urdf.rviz
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_og.urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf_new.urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/urdf/moveo_urdf.urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/package_run_dependencies/moveo_urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/parent_prefix_path/moveo_urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.sh
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/ament_prefix_path.dsv
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/path.sh
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/environment/path.dsv
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.bash
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.sh
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.zsh
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/local_setup.dsv
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/package.dsv
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/ament_index/resource_index/packages/moveo_urdf
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig.cmake
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/cmake/moveo_urdfConfig-version.cmake
+-- Installing: /home/ros2/moveo_ros2_ws/src/install/moveo_urdf/share/moveo_urdf/package.xml

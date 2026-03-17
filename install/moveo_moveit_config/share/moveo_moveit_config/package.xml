@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>moveo_moveit_config</name>
+  <version>1.0.0</version>
+  <description>ROS 2 MoveIt 2 configuration package for the BCN3D Moveo robotic arm.</description>
+
+  <maintainer email="jesse.weisberg@gmail.com">Jesse Weisberg</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>joint_state_publisher</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>joy</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>controller_manager</depend>
+  <depend>joint_state_broadcaster</depend>
+  <depend>joint_trajectory_controller</depend>
+  <depend>moveit_configs_utils</depend>
+  <depend>moveit_kinematics</depend>
+  <depend>moveit_planners_ompl</depend>
+  <depend>moveit_ros_benchmarks</depend>
+  <depend>moveit_ros_move_group</depend>
+  <depend>moveit_ros_planning_interface</depend>
+  <depend>moveit_servo</depend>
+  <depend>moveit_ros_visualization</depend>
+  <depend>moveit_setup_assistant</depend>
+  <depend>moveo_moveit</depend>
+  <depend>moveo_urdf</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>ros2_control</depend>
+  <depend>ros2_controllers</depend>
+  <depend>rviz2</depend>
+  <depend>tf2_ros</depend>
+  <depend>xacro</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

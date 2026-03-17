@@ -1,0 +1,11 @@
+source;share/moveo_moveit/hook/cmake_prefix_path.ps1
+source;share/moveo_moveit/hook/cmake_prefix_path.dsv
+source;share/moveo_moveit/hook/cmake_prefix_path.sh
+source;share/moveo_moveit/hook/ld_library_path_lib.ps1
+source;share/moveo_moveit/hook/ld_library_path_lib.dsv
+source;share/moveo_moveit/hook/ld_library_path_lib.sh
+source;share/moveo_moveit/local_setup.bash
+source;share/moveo_moveit/local_setup.dsv
+source;share/moveo_moveit/local_setup.ps1
+source;share/moveo_moveit/local_setup.sh
+source;share/moveo_moveit/local_setup.zsh
